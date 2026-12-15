@@ -1,0 +1,19 @@
+{
+  "name": "Jonas Cordes",
+  "role": "[Placeholder] Product designer and engineer",
+  "intro": "[Placeholder] I'm a product design and engineering student interested in vehicles, physical products and the spaces people use them in. Here is what I'm working on and how I bring ideas to life.",
+  "email": "hello@example.com",
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/" }
+  ],
+  "currentWork": {
+    "position": "[Your position]",
+    "company": "[Company name]",
+    "bullets": [
+      "[What you're responsible for]",
+      "[What you're making or improving right now]",
+      "[What you're working on next]"
+    ]
+  },
+  "showPlaceholderNotes": true
+}
