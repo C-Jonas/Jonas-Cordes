@@ -1,0 +1,84 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ProjectRow from '../components/ProjectRow.astro';
+import site from '../data/site.json';
+import portrait from '../assets/portrait.jpg';
+
+const all = (await getCollection('projects', (p) => !p.data.hidden)).sort(
+  (x, y) => x.data.order - y.data.order,
+);
+const current = all.filter((p) => p.data.category === 'current');
+const personal = all.filter((p) => p.data.category === 'personal');
+const university = all.filter((p) => p.data.category === 'university');
+const isPlaceholder = (s: string) => s.includes('[');
+const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
+---
+<Base>
+  <section class="band intro">
+    <div class="wrap grid">
+      <div>
+        <p class="eyebrow">Intro</p>
+        <h1>Hi, I'm<br />{site.name}.</h1>
+        {site.showPlaceholderNotes && site.intro.startsWith('[Placeholder]') && <p class="note">Draft text</p>}
+        <p class="lead">{clean(site.intro)}</p>
+      </div>
+      <div class="rounded portrait">
+        <Image src={portrait} alt={`Portrait of ${site.name}`} widths={[400, 700, 1000]} sizes="(max-width: 800px) 100vw, 460px" loading="eager" />
+      </div>
+    </div>
+  </section>
+
+  <section id="current" class="band cloud">
+    <div class="wrap">
+      <p class="eyebrow">01 / Current work</p>
+      <div class="current">
+        <div>
+          <h2>{site.currentWork.position}</h2>
+          <p class="muted company">{site.currentWork.company}</p>
+          {site.showPlaceholderNotes && isPlaceholder(site.currentWork.position) && <p class="note">To be filled in</p>}
+        </div>
+        <div>
+          <p class="label">What I'm working on</p>
+          <ul>{site.currentWork.bullets.map((b) => <li>{b}</li>)}</ul>
+        </div>
+      </div>
+      {current.length > 0 && <div class="projects">{current.map((p, i) => <ProjectRow project={p} flip={i % 2 === 1} />)}</div>}
+    </div>
+  </section>
+
+  <section id="personal" class="band">
+    <div class="wrap">
+      <p class="eyebrow">02 / Personal</p>
+      <h2 class="section-title">Personal projects</h2>
+      {personal.map((p, i) => <ProjectRow project={p} flip={i % 2 === 1} />)}
+    </div>
+  </section>
+
+  <section id="university" class="band cloud">
+    <div class="wrap">
+      <p class="eyebrow">03 / University</p>
+      <h2 class="section-title">University projects</h2>
+      {university.map((p, i) => <ProjectRow project={p} flip={i % 2 === 0} />)}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .intro { padding-top: 72px; }
+  .grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
+  .grid h1 { margin-bottom: 24px; }
+  .portrait { aspect-ratio: 5 / 4; }
+  .current { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .company { margin-top: 8px; }
+  .label { font-weight: 600; margin-bottom: 8px; }
+  ul { margin: 0; padding-left: 20px; color: #424245; }
+  li + li { margin-top: 4px; }
+  .projects { margin-top: 64px; }
+  .section-title { margin-bottom: 48px; }
+  @media (max-width: 800px) {
+    .grid, .current { grid-template-columns: 1fr; gap: 32px; }
+    .band { padding: 64px 0; }
+  }
+</style>

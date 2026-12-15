@@ -1,0 +1,96 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { labels } from '../../lib/labels';
+import site from '../../data/site.json';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('projects', (p) => !p.data.hidden)).sort(
+    (x, y) => x.data.order - y.data.order,
+  );
+  const order = ['current', 'personal', 'university'];
+  all.sort((x, y) => order.indexOf(x.data.category) - order.indexOf(y.data.category));
+  return all.map((project, i) => ({
+    params: { slug: project.id },
+    props: { project, next: all[(i + 1) % all.length] },
+  }));
+}
+
+const { project, next } = Astro.props;
+const d = project.data;
+const { Content } = await render(project);
+const [a, b, c] = labels[d.category];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const section = { current: 'Current work', personal: 'Personal project', university: 'University project' }[d.category];
+---
+<Base title={d.title} description={d.summary.replace(/^\[Placeholder\]\s*/, "")}>
+  <article>
+    <header class="band head">
+      <div class="wrap">
+        <p class="eyebrow"><a href={`${base}/#${d.category}`}>{section}</a>{d.year && ` / ${d.year}`}</p>
+        <h1>{d.title}</h1>
+        {site.showPlaceholderNotes && d.placeholder && <p class="note">Draft text, to be written by Jonas</p>}
+        <p class="lead">{d.summary.replace(/^\[Placeholder\]\s*/, "")}</p>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <div class="rounded cover">
+        <Image src={d.cover} alt={d.coverAlt} widths={[800, 1400, 2000]} sizes="(max-width: 1080px) 100vw, 1032px" loading="eager" />
+      </div>
+    </div>
+
+    <section class="band">
+      <div class="wrap cols">
+        <table class="facts">
+          <tr><th>{a}</th><td>{d.brief}</td></tr>
+          <tr><th>{b}</th><td>{d.tasks}</td></tr>
+          <tr><th>{c}</th><td>{d.result}</td></tr>
+        </table>
+        <div class="body"><Content /></div>
+      </div>
+    </section>
+
+    {d.gallery.length > 0 && (
+      <section class="band cloud">
+        <div class="wrap gallery">
+          {d.gallery.map((g) => (
+            <figure>
+              <div class="rounded"><Image src={g.image} alt={g.alt} widths={[600, 1000, 1600]} sizes="(max-width: 800px) 100vw, 516px" /></div>
+              {g.caption && <figcaption>{g.caption}</figcaption>}
+            </figure>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <nav class="band nextnav">
+      <div class="wrap">
+        <p class="eyebrow">Next project</p>
+        <a class="next" href={`${base}/projects/${next.id}/`}>{next.data.title} &rsaquo;</a>
+        <p><a href={`${base}/`}>&lsaquo; Back to all projects</a></p>
+      </div>
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .head { padding-bottom: 48px; }
+  .head h1 { margin-bottom: 20px; }
+  .head .lead { max-width: 46ch; }
+  .cover { aspect-ratio: 16 / 9; }
+  .cols { display: grid; grid-template-columns: 1fr 1.3fr; gap: 56px; align-items: start; }
+  .body { font-size: 18px; color: #424245; }
+  .body :global(h2) { font-size: 28px; margin: 1.4em 0 0.5em; color: var(--ink); }
+  .body :global(h2:first-child) { margin-top: 0; }
+  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  figure { margin: 0; }
+  figure .rounded { aspect-ratio: 4 / 3; }
+  figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
+  .nextnav { border-top: 1px solid var(--line); }
+  .next { display: inline-block; font-size: clamp(28px, 4vw, 40px); font-weight: 700; letter-spacing: -0.03em; color: var(--ink); margin-bottom: 24px; }
+  @media (max-width: 800px) {
+    .cols, .gallery { grid-template-columns: 1fr; gap: 32px; }
+  }
+</style>

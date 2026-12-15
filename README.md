@@ -1,2 +1,63 @@
-# Jonas-Cordes
-Portfolio Jonas Cordes
+# Jonas Cordes · Portfolio
+
+Live site: https://c-jonas.github.io/jonas-cordes/
+
+Built with [Astro](https://astro.build). Every change saved to the `main` branch
+publishes the site again automatically, in about two minutes (see the **Actions** tab).
+
+## Change text without installing anything
+
+You can do everything below on github.com: open a file, click the pencil icon
+(**Edit this file**), make the change, then click **Commit changes**.
+
+### Your name, intro, email and current job
+
+Edit [`src/data/site.json`](src/data/site.json). Keep the quotes and commas as they are;
+only change the text between the quotes.
+
+- `intro`: the sentence under "Hi, I'm Jonas Cordes."
+- `email`, `links`: shown in the footer.
+- `currentWork`: the "Current work" section.
+- `showPlaceholderNotes`: set to `false` once all draft text is replaced, to hide the yellow "Draft text" labels.
+
+### A project
+
+Each project is one folder in [`src/content/projects/`](src/content/projects/), holding
+an `index.md` file and its pictures. In `index.md`:
+
+- The part between the two `---` lines is the project's info: `title`, `category`
+  (`current`, `personal` or `university`), `order` (1 is shown first), `year`, `summary`,
+  the cover picture, and the three short lines `brief`, `tasks`, `result`.
+- Below the second `---` is the full story. `## ` at the start of a line makes a heading.
+- Set `placeholder: false` once the text is real. Set `hidden: true` to take a project offline.
+- Text in `[square brackets]` is a placeholder or a guess. Replace it.
+
+### Add a new project
+
+1. Open an existing project folder, open its `index.md`, and copy everything in it.
+2. Go back to `src/content/projects/`, click **Add file > Create new file**, and type a
+   name like `my-new-project/index.md` (the part before `/` becomes the web address).
+3. Paste, change the text, and commit.
+4. Open the new folder, click **Add file > Upload files**, and upload the pictures.
+   Use the same file names in `cover:` and `gallery:`.
+
+### Pictures
+
+- Use JPG or PNG, ideally under 2 MB and about 2000 pixels wide. The site makes
+  smaller web versions automatically.
+- iPhone HEIC photos must be converted to JPG first (on a Mac: open in Preview,
+  **File > Export**, choose JPEG).
+- Every picture needs a short description (`coverAlt`, `alt`) for people using screen readers.
+
+### Change the portrait
+
+Replace `src/assets/portrait.jpg` with a new picture of the same name.
+
+### Colours and fonts
+
+All colours are at the top of [`src/styles/global.css`](src/styles/global.css).
+
+## Work on your computer (optional)
+
+Install [Node.js](https://nodejs.org) 24, then in this folder run `npm install` and
+`npm run dev`, and open the address it prints.

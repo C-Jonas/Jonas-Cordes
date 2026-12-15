@@ -1,0 +1,33 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+// Each project is one folder in src/content/projects/ with an index.md file
+// and its pictures next to it. The fields below are what index.md can contain.
+const projects = defineCollection({
+  loader: glob({ pattern: '*/index.md', base: './src/content/projects' }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      // Where the project appears on the home page.
+      category: z.enum(['current', 'personal', 'university']),
+      // Lower numbers are shown first within a section.
+      order: z.number().default(10),
+      year: z.string().optional(),
+      summary: z.string(),
+      cover: image(),
+      coverAlt: z.string(),
+      brief: z.string(),
+      tasks: z.string(),
+      result: z.string(),
+      gallery: z
+        .array(z.object({ image: image(), alt: z.string(), caption: z.string().optional() }))
+        .default([]),
+      // true = show a small "draft text" note on the page until the real text is in.
+      placeholder: z.boolean().default(false),
+      // true = hide the project from the site entirely.
+      hidden: z.boolean().default(false),
+    }),
+});
+
+export const collections = { projects };
