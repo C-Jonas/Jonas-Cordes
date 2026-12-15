@@ -1,6 +1,6 @@
 # Jonas Cordes · Portfolio
 
-Live site: https://c-jonas.github.io/jonas-cordes/
+Live site: https://c-jonas.github.io/Jonas-Cordes/
 
 Built with [Astro](https://astro.build). Every change saved to the `main` branch
 publishes the site again automatically, in about two minutes (see the **Actions** tab).
