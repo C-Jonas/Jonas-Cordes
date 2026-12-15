@@ -17,12 +17,16 @@ const projects = defineCollection({
       summary: z.string(),
       cover: image(),
       coverAlt: z.string(),
+      // 'contain' shows the whole picture (good for renders on white); 'cover' fills the frame.
+      coverFit: z.enum(['cover', 'contain']).default('cover'),
       brief: z.string(),
       tasks: z.string(),
       result: z.string(),
       gallery: z
         .array(z.object({ image: image(), alt: z.string(), caption: z.string().optional() }))
         .default([]),
+      // true = show this project's cover in the photo collage at the top of the home page.
+      featured: z.boolean().default(false),
       // true = show a small "draft text" note on the page until the real text is in.
       placeholder: z.boolean().default(false),
       // true = hide the project from the site entirely.

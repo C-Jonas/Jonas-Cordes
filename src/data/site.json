@@ -1,7 +1,8 @@
 {
   "name": "Jonas Cordes",
-  "role": "[Placeholder] Product designer and engineer",
-  "intro": "[Placeholder] I'm a product design and engineering student interested in vehicles, physical products and the spaces people use them in. Here is what I'm working on and how I bring ideas to life.",
+  "firstName": "Jonas",
+  "intro": "[Placeholder] Product design and engineering student. I design vehicles, objects and spaces, and I build them too.",
+  "about": "[Placeholder] Write a few sentences about yourself here: what you study and where, what drives you, and what kind of work you are looking for.",
   "email": "hello@example.com",
   "links": [
     { "label": "LinkedIn", "url": "https://www.linkedin.com/" }

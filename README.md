@@ -1,6 +1,6 @@
 # Jonas Cordes · Portfolio
 
-Live site: https://c-jonas.github.io/jonas-cordes/
+Live site: https://c-jonas.github.io/Jonas-Cordes/
 
 Built with [Astro](https://astro.build). Every change saved to the `main` branch
 publishes the site again automatically, in about two minutes (see the **Actions** tab).
@@ -15,7 +15,8 @@ You can do everything below on github.com: open a file, click the pencil icon
 Edit [`src/data/site.json`](src/data/site.json). Keep the quotes and commas as they are;
 only change the text between the quotes.
 
-- `intro`: the sentence under "Hi, I'm Jonas Cordes."
+- `intro`: the sentence under "Hi, I'm Jonas."
+- `about`: the text next to the portrait in the About section.
 - `email`, `links`: shown in the footer.
 - `currentWork`: the "Current work" section.
 - `showPlaceholderNotes`: set to `false` once all draft text is replaced, to hide the yellow "Draft text" labels.
@@ -29,6 +30,8 @@ an `index.md` file and its pictures. In `index.md`:
   (`current`, `personal` or `university`), `order` (1 is shown first), `year`, `summary`,
   the cover picture, and the three short lines `brief`, `tasks`, `result`.
 - Below the second `---` is the full story. `## ` at the start of a line makes a heading.
+- `coverFit: contain` shows the whole cover picture on white (good for renders and drawings); leave it out to fill the frame.
+- `featured: true` puts the cover in the photo collage at the top of the home page (up to three projects).
 - Set `placeholder: false` once the text is real. Set `hidden: true` to take a project offline.
 - Text in `[square brackets]` is a placeholder or a guess. Replace it.
 

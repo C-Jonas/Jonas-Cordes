@@ -3,10 +3,11 @@ import '@fontsource-variable/inter';
 import '../styles/global.css';
 import site from '../data/site.json';
 
-interface Props { title?: string; description?: string }
+interface Props { title?: string; description?: string; dark?: boolean }
 const { title, description = site.intro } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · Portfolio`;
+const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
 ---
 <!doctype html>
 <html lang="en">
@@ -14,50 +15,69 @@ const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · Portfoli
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
-    <meta name="description" content={description.replace(/^\[Placeholder\]\s*/, '')} />
+    <meta name="description" content={clean(description)} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={clean(description)} />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   </head>
   <body>
-    <header class="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="globalnav">
       <div class="wrap bar">
         <a class="name" href={`${base}/`}>{site.name}</a>
-        <nav>
-          <a href={`${base}/#current`}>Current work</a>
-          <a href={`${base}/#personal`}>Personal projects</a>
-          <a href={`${base}/#university`}>University projects</a>
+        <nav aria-label="Main">
+          <a href={`${base}/#work`}>Work</a>
+          <a href={`${base}/#now`}>Now</a>
+          <a href={`${base}/#about`}>About</a>
+          <a href={`${base}/#contact`}>Contact</a>
         </nav>
       </div>
     </header>
-    <main><slot /></main>
+    <main id="main"><slot /></main>
     <footer class="foot">
-      <div class="wrap bar">
-        <span>{site.name} / Portfolio</span>
-        <span class="links">
-          {site.links.map((l) => <a href={l.url}>{l.label}</a>)}
-          <a href={`mailto:${site.email}`}>{site.email}</a>
-        </span>
+      <div class="wrap">
+        <div class="footbar">
+          <span>© {new Date().getFullYear()} {site.name}</span>
+          <span class="footlinks">
+            {site.links.map((l) => <a href={l.url}>{l.label}</a>)}
+            <a href={`mailto:${site.email}`}>Email</a>
+          </span>
+        </div>
       </div>
     </footer>
+    <script>
+      const els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        }, { rootMargin: '0px 0px -8% 0px' });
+        els.forEach((el) => io.observe(el));
+      } else {
+        els.forEach((el) => el.classList.add('in'));
+      }
+    </script>
   </body>
 </html>
 
 <style>
-  .top {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(255, 255, 255, 0.82);
-    backdrop-filter: saturate(180%) blur(20px);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 12px; top: 12px; z-index: 100; background: #fff; padding: 8px 12px; }
+  .globalnav {
+    position: sticky; top: 0; z-index: 50; height: 48px;
+    background: rgba(251, 251, 253, 0.8);
+    backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   }
-  .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 56px; }
-  .name { color: var(--ink); font-weight: 600; }
-  nav { display: flex; gap: 24px; font-size: 14px; }
-  nav a { color: var(--ink); opacity: 0.8; }
+  .bar { height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .name { color: var(--ink); font-weight: 600; font-size: 15px; letter-spacing: -0.01em; }
+  .name:hover { text-decoration: none; }
+  nav { display: flex; gap: 28px; }
+  nav a { color: var(--ink); font-size: 13px; opacity: 0.85; transition: opacity 0.2s; }
   nav a:hover { opacity: 1; text-decoration: none; }
-  .foot { padding: 28px 0; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); }
-  .foot .links { display: flex; gap: 20px; flex-wrap: wrap; }
-  @media (max-width: 700px) {
-    .bar { flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; gap: 6px 24px; }
-    nav { gap: 16px; font-size: 13px; overflow-x: auto; }
-  }
+  .foot { background: var(--cloud); color: var(--muted); font-size: 12px; padding: 20px 0 28px; }
+  .footbar { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 16px; }
+  .footlinks { display: flex; gap: 20px; }
+  .footlinks a { color: #424245; }
+  @media (max-width: 560px) { nav { gap: 16px; } .name { font-size: 14px; } }
 </style>

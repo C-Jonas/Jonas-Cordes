@@ -9,6 +9,7 @@ coverAlt: Two fabric fish-shaped throwing toy prototypes with braided rope handl
 brief: "[The brief and your design approach]"
 tasks: "[Your role and what you contributed]"
 result: "[What the team delivered]"
+featured: true
 placeholder: true
 gallery:
   - image: ./storyboard.jpg

@@ -9,6 +9,7 @@ coverAlt: Interior of the Vinum Cordes wine bar with a long wooden table set wit
 brief: "[The idea and why you started]"
 tasks: "[What you tried, built, and changed]"
 result: "[What you made and what you learned]"
+featured: true
 placeholder: true
 gallery:
   - image: ./facade.jpg
