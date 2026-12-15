@@ -9,6 +9,7 @@ coverAlt: 3D render of a weathered box camper with open rear doors and a ramp st
 brief: "[The idea and why you started]"
 tasks: "[What you tried, built, and changed]"
 result: "[What you made and what you learned]"
+featured: true
 placeholder: true
 gallery:
   - image: ./interior.jpg

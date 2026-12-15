@@ -5,6 +5,7 @@ order: 3
 year: "[Year]"
 summary: "[Placeholder] An interactive exhibit cabinet with a small aquarium window and an information screen for children and adults."
 cover: ./concept.jpg
+coverFit: contain
 coverAlt: Concept drawing of an adult and child looking into an aquarium window in a tall white exhibit cabinet
 brief: "[The brief and your design approach]"
 tasks: "[Your role and what you contributed]"

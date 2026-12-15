@@ -7,6 +7,7 @@ order: 1
 year: "[Year]"
 summary: "[Placeholder] A modular cargo e-bike frame that can carry children or boxes on the same base."
 cover: ./render.jpg
+coverFit: contain
 coverAlt: Side-view render of a black cargo e-bike with a long rear rack and front carrier rail
 brief: "[The brief and your design approach]"
 tasks: "[Your role and what you contributed]"
