@@ -1,19 +1,23 @@
 {
   "name": "Jonas Cordes",
   "firstName": "Jonas",
-  "intro": "[Placeholder] Product design and engineering student. I design vehicles, objects and spaces, and I build them too.",
-  "about": "[Placeholder] Write a few sentences about yourself here: what you study and where, what drives you, and what kind of work you are looking for.",
+  "intro": "Industrial Design Engineering, The Hague University of Applied Sciences. I believe the finest designs come from the harmonious blend of function and form.",
+  "about": "Born in Germany, having lived in France and studied in the Netherlands, I consider myself highly receptive to new ideas. My aim is to create designs that excel in both practicality and aesthetics. Beyond my studies you'll often find me playing team sports or working on personal projects. From renovating houses to restoring oldtimers, I love unleashing creativity and solving unforeseen challenges along the way.",
   "email": "hello@example.com",
   "links": [
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/" }
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/"
+    }
   ],
   "currentWork": {
-    "position": "[Your position]",
-    "company": "[Company name]",
+    "position": "Railway infrastructure",
+    "company": "[Company name] · 2026",
+    "intro": "I implement new railway infrastructure systems into and on existing railways in Germany. My goal in this role is to improve my project management skills.",
     "bullets": [
-      "[What you're responsible for]",
-      "[What you're making or improving right now]",
-      "[What you're working on next]"
+      "Contractor management",
+      "Coordinating project implementation",
+      "Overseeing tendering processes for infrastructure projects on multiple fronts"
     ]
   },
   "showPlaceholderNotes": true
