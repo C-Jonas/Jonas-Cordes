@@ -1,13 +1,19 @@
 /* Colours and sizes. Change them here to restyle the whole site. */
 :root {
-  --ink: #1d1d1f;
-  --cloud: #f5f5f7;
+  /* Colour palette (from "Color palet" in the Drive folder) */
+  --ink: #353535;        /* charcoal: text and dark sections */
+  --accent: #be5026;     /* orange: links, buttons, highlights */
+  --accent-hover: #a2421d;
+  --accent-light: #e27a4f; /* orange on dark backgrounds */
+  --grey: #9b9b9b;       /* grey: lines and small details */
   --white: #ffffff;
-  --black: #000000;
-  --link: #0066cc;
-  --link-dark: #2997ff;
-  --muted: #6e6e73;
-  --line: #d2d2d7;
+  --cloud: #f2f2f2;      /* light grey section background */
+  --body: #4a4a4a;       /* paragraph text */
+  --muted: #6f6f6f;      /* secondary text (readable grey) */
+  --line: #d9d9d9;
+  --dark-card: #404040;
+  --link: var(--accent);
+  --link-dark: var(--accent-light);
   --radius: 28px;
   --max: 1200px;
   --font: 'Inter Variable', Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
@@ -44,7 +50,7 @@ h1, h2, h3 { font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; }
 .links { display: flex; gap: 28px; justify-content: center; flex-wrap: wrap; }
 
 .pill { display: inline-block; padding: 12px 24px; border-radius: 980px; background: var(--link); color: #fff; font-weight: 500; }
-.pill:hover { text-decoration: none; background: #0077ed; }
+.pill:hover { text-decoration: none; background: var(--accent-hover); }
 
 .note { display: inline-block; font-size: 12px; font-weight: 500; color: #8a5a00; background: #fff4d6; border-radius: 999px; padding: 3px 10px; letter-spacing: 0; }
 
