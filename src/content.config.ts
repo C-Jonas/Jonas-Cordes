@@ -14,6 +14,10 @@ const projects = defineCollection({
       // Lower numbers are shown first within a section.
       order: z.number().default(10),
       year: z.string().optional(),
+      // Optional facts shown under the title on the project page.
+      client: z.string().optional(),
+      team: z.string().optional(),
+      status: z.string().optional(),
       summary: z.string(),
       cover: image(),
       coverAlt: z.string(),

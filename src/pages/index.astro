@@ -25,7 +25,7 @@ const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
 <Base>
   <section class="hero">
     <div class="narrow center">
-      <p class="eyebrow">Portfolio</p>
+      <p class="eyebrow">Industrial Design Engineering · Portfolio</p>
       <h1 class="display">Hi, I'm {site.firstName}.</h1>
       {draft(site.intro) && <p class="note">Draft text</p>}
       <p class="sub intro">{clean(site.intro)}</p>
@@ -60,7 +60,8 @@ const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
       <p class="eyebrow reveal">Current work</p>
       <h2 class="headline reveal">{site.currentWork.position}</h2>
       <p class="sub company reveal">{site.currentWork.company}</p>
-      {draft(site.currentWork.position) && <p class="note">To be filled in</p>}
+      {site.currentWork.intro && <p class="nowintro reveal">{site.currentWork.intro}</p>}
+      {draft(site.currentWork.company) && <p class="note">Company name to be filled in</p>}
       <ul class="cards">
         {site.currentWork.bullets.map((b, i) => (
           <li class="reveal"><span class="num">0{i + 1}</span>{b}</li>
@@ -138,6 +139,7 @@ const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
   .now .headline { margin-bottom: 10px; }
   .now .company { color: #86868b; }
   .now .note { margin-top: 14px; }
+  .nowintro { font-size: 21px; line-height: 1.45; color: #f5f5f7; max-width: 40ch; margin: 28px auto 0; }
   .cards { list-style: none; padding: 0; margin: 56px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: left; }
   .cards li { background: #1d1d1f; border-radius: 22px; padding: 32px 28px; font-size: 19px; line-height: 1.4; font-weight: 500; min-height: 180px; }
   .num { display: block; font-size: 14px; color: var(--link-dark); font-weight: 600; margin-bottom: 18px; }
