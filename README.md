@@ -51,6 +51,12 @@ an `index.md` file and its pictures. In `index.md`:
 - iPhone HEIC photos must be converted to JPG first (on a Mac: open in Preview,
   **File > Export**, choose JPEG).
 - Every picture needs a short description (`coverAlt`, `alt`) for people using screen readers.
+  On the project page the `alt` text is also shown under the picture.
+- `cover.jpg` is the project's cover (home page tile, top of the project page, "Next project" card).
+  This matches the "Project data" folders in Drive, where one picture per project is called "cover".
+- Every picture listed under `gallery:` is shown in the slideshow on the project page, in that
+  order. The slideshow moves on by itself every 5 seconds, stops while the mouse is over it,
+  and has arrows, dots and a pause button.
 
 ### Change the portrait
 

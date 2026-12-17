@@ -5,27 +5,33 @@ order: 3
 year: "2024"
 client: Ten:07
 summary: A versatile long-tail cargo bike for young families, for school drop-offs, grocery shopping and other daily errands.
-cover: ./render.jpg
+cover: ./cover.jpg
 coverFit: contain
-coverAlt: Side-view render of a black long-tail cargo bike
+coverAlt: "Render of a yellow long-tail cargo bike on an orange background"
 brief: Design a versatile long-tail cargo bike for young families that matches Ten:07's existing model and puts functionality, safety and convenience first.
 tasks: Research, creating an ideation template for our package design, and time management.
 result: A final design with an e-drive train, a back rack for two children and colours inspired by the brand's banana story.
 gallery:
-  - image: ./orange.jpg
-    alt: Render of the yellow cargo bike on an orange background
-  - image: ./colours.jpg
-    alt: Four colour versions of the bike next to bananas going from green to brown
-    caption: Colours follow a banana's lifetime, from green to yellow to orange to brown.
-  - image: ./sketch.jpg
-    alt: Yellow concept sketches of the bike with child seats and a front box
-    caption: Concept sketches.
-  - image: ./drive-train.jpg
-    alt: Close-up render of the e-drive train
-    caption: E-drive train.
-  - image: ./back-rack.jpg
-    alt: Close-up render of the back rack over the rear wheel
-    caption: Back rack.
+  - image: ./01.jpg
+    alt: "Render on a dark background"
+  - image: ./02.jpg
+    alt: "Render, front three-quarter view"
+  - image: ./03.jpg
+    alt: "Detail of the mid-drive motor"
+  - image: ./04.jpg
+    alt: "Detail of the rear rack"
+  - image: ./05.jpg
+    alt: "Project poster"
+  - image: ./06.jpg
+    alt: "Colour option: yellow"
+  - image: ./07.jpg
+    alt: "Render from above"
+  - image: ./08.jpg
+    alt: "Colour option: green"
+  - image: ./09.jpg
+    alt: "Colour option: black"
+  - image: ./10.jpg
+    alt: "Colour option: orange"
 ---
 
 ## The brief

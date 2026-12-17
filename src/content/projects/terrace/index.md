@@ -10,6 +10,7 @@ brief: "[Why the terrace was needed]"
 tasks: Planning and construction.
 result: "[How the terrace turned out]"
 placeholder: true
+hidden: true
 gallery:
   - image: ./model-2.jpg
     alt: 3D model of the terrace's wooden support structure in front of the building
