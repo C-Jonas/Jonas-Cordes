@@ -12,17 +12,31 @@ result: "[Which variant was chosen, and where the project stands]"
 placeholder: true
 gallery:
   - image: ./01.jpg
-    alt: "Concept for the street side"
+    alt: "Garden side with the large sliding doors"
   - image: ./02.jpg
-    alt: "Concept with a darker timber facade"
+    alt: "Gable end with the entrance"
   - image: ./03.jpg
-    alt: "Garden side with the open dining corner"
+    alt: "The long street side"
   - image: ./04.jpg
-    alt: "Side view with the roof window"
+    alt: "Corner window into the dining room"
   - image: ./05.jpg
-    alt: "Variant with a tiled roof"
+    alt: "The dining corner from outside"
   - image: ./06.jpg
-    alt: "View into the kitchen"
+    alt: "Close-up of the corner window and dining table"
+  - image: ./07.jpg
+    alt: "View into the kitchen through the sliding doors"
+  - image: ./08.jpg
+    alt: "Through the window to the kitchen island"
+  - image: ./09.jpg
+    alt: "The dining room behind the corner window"
+  - image: ./10.jpg
+    alt: "Variant with a tiled roof"
+  - image: ./11.jpg
+    alt: "Gable end with the driveway"
+  - image: ./12.jpg
+    alt: "Garden side with the roof window"
+  - image: ./13.jpg
+    alt: "The house from the hedge side"
 ---
 
 ## The project

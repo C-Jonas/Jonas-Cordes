@@ -46,6 +46,12 @@ gallery:
     alt: "The trailer in the desert"
   - image: ./16.jpg
     alt: "Storyboard of the player walkthrough"
+  - image: ./17.jpg
+    alt: "Render of the hydrogen tank puzzle behind glass"
+  - image: ./18.jpg
+    alt: "Render of the piping puzzle built into the desk"
+  - image: ./19.jpg
+    alt: "Render of the corner desk with the puzzle board"
 ---
 
 ## The challenge
