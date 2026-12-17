@@ -41,6 +41,13 @@ gallery:
     alt: "CAD model, underside and diffuser"
   - image: ./14.jpg
     alt: "CAD model, top view"
+videos:
+  - file: formula-assembly.mp4
+    title: "Airflow simulation around the car in SolidWorks"
+    poster: formula-assembly.jpg
+  - file: formula-body-mount.mp4
+    title: "Animation of the body mount"
+    poster: formula-body-mount.jpg
 ---
 
 ## The project

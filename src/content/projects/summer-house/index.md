@@ -31,6 +31,18 @@ gallery:
     alt: "Living area with the TV wall and kitchen"
   - image: ./10.jpg
     alt: "Stairwell with the skylight"
+  - image: ./11.jpg
+    alt: "Building application: elevations"
+  - image: ./12.jpg
+    alt: "Building application: floor plans, part 1"
+  - image: ./13.jpg
+    alt: "Building application: floor plans with furniture"
+  - image: ./14.jpg
+    alt: "Building application: floor plans, part 2"
+videos:
+  - file: summer-house-walkthrough.mp4
+    title: "Walk-through of the 3D model"
+    poster: summer-house-walkthrough.jpg
 ---
 
 ## The project

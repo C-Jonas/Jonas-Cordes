@@ -25,6 +25,16 @@ gallery:
     alt: "Building the kitchen"
   - image: ./07.jpg
     alt: "Paving the courtyard"
+  - image: ./08.jpg
+    alt: "Building application drawing: attic plan, section and elevations"
+  - image: ./09.jpg
+    alt: "Building application drawing: upper and ground floor plans, side elevation"
+  - image: ./10.jpg
+    alt: "Floor plan, ground floor"
+  - image: ./11.jpg
+    alt: "Floor plan, first floor"
+  - image: ./12.jpg
+    alt: "Floor plan, attic"
 ---
 
 ## About

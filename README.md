@@ -70,3 +70,17 @@ All colours are at the top of [`src/styles/global.css`](src/styles/global.css).
 
 Install [Node.js](https://nodejs.org) 24, then in this folder run `npm install` and
 `npm run dev`, and open the address it prints.
+
+### Videos and downloads
+
+Put a project's videos and downloadable files (PDF, PowerPoint) in `public/media/<project folder name>/`, then list them in that project's `index.md`:
+
+```yaml
+videos:
+  - file: walkthrough.mp4      # MP4 (H.264), keep it small: GitHub refuses files over 100 MB
+    title: "Walk-through of the 3D model"
+    poster: walkthrough.jpg    # optional still shown before the video plays
+downloads:
+  - file: poster.pdf
+    label: "Project poster"
+```

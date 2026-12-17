@@ -32,6 +32,13 @@ gallery:
     alt: "Colour option: black"
   - image: ./10.jpg
     alt: "Colour option: orange"
+  - image: ./11.jpg
+    alt: "Concept sketches of the bike and its features"
+downloads:
+  - file: poster.pdf
+    label: "Project poster"
+  - file: final-client-presentation.pptx
+    label: "Final client presentation"
 ---
 
 ## The brief

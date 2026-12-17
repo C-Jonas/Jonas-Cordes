@@ -29,6 +29,13 @@ const projects = defineCollection({
       gallery: z
         .array(z.object({ image: image(), alt: z.string(), caption: z.string().optional() }))
         .default([]),
+      // Videos shown in a player below the slideshow. 'file' and 'poster' are
+      // names of files in public/media/<project folder name>/.
+      videos: z
+        .array(z.object({ file: z.string(), title: z.string(), poster: z.string().optional() }))
+        .default([]),
+      // Files visitors can download (PDF, PowerPoint...), also in public/media/<project folder name>/.
+      downloads: z.array(z.object({ file: z.string(), label: z.string() })).default([]),
       // true = show this project's cover in the photo collage at the top of the home page.
       featured: z.boolean().default(false),
       // true = show a small "draft text" note on the page until the real text is in.

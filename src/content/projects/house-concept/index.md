@@ -37,6 +37,10 @@ gallery:
     alt: "Garden side with the roof window"
   - image: ./13.jpg
     alt: "The house from the hedge side"
+  - image: ./14.jpg
+    alt: "Elevations, current version"
+  - image: ./15.jpg
+    alt: "Elevations with the original facade material"
 ---
 
 ## The project

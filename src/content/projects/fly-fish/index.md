@@ -30,6 +30,12 @@ gallery:
     alt: "Filling the fish"
   - image: ./08.jpg
     alt: "Prototype with its rope tail"
+  - image: ./09.jpg
+    alt: "Sewing pattern for the body, wings and tail"
+videos:
+  - file: flyfish.mp4
+    title: "Throwing the Fly Fish"
+    poster: flyfish.jpg
 ---
 
 ## The brief

@@ -50,6 +50,12 @@ gallery:
     alt: "The bar with seating"
   - image: ./19.jpg
     alt: "The finished wine shelves and counter"
+  - image: ./20.jpg
+    alt: "Floor plan of the ground floor before the works"
+  - image: ./21.jpg
+    alt: "Electrical installation plan"
+  - image: ./22.jpg
+    alt: "Waste-water plan"
 ---
 
 ## About
