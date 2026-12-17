@@ -25,6 +25,19 @@ gallery:
     alt: "Concept sketch, visitor story"
   - image: ./06.jpg
     alt: "Concept sketch, exhibit"
+  - image: ./07.jpg
+    alt: "Technical drawing of the motherboard plate"
+  - image: ./08.jpg
+    alt: "Technical drawing of the aluminium cover"
+  - image: ./09.jpg
+    alt: "Technical drawing of the aluminium profile"
+videos:
+  - file: aquarium.mp4
+    title: "The holographic display in action"
+    poster: aquarium.jpg
+downloads:
+  - file: building-instructions.pdf
+    label: "Building instructions"
 ---
 
 ## The challenge

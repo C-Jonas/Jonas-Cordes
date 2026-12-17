@@ -46,6 +46,24 @@ gallery:
     alt: "The trailer in the desert"
   - image: ./16.jpg
     alt: "Storyboard of the player walkthrough"
+  - image: ./17.jpg
+    alt: "Render of the hydrogen tank puzzle behind glass"
+  - image: ./18.jpg
+    alt: "Render of the piping puzzle built into the desk"
+  - image: ./19.jpg
+    alt: "Render of the corner desk with the puzzle board"
+  - image: ./20.jpg
+    alt: "Electrical installation plan of the trailer"
+  - image: ./21.jpg
+    alt: "Assembly drawing of the 3.3 m table"
+  - image: ./22.jpg
+    alt: "Drawing of the 2.4 m table"
+  - image: ./23.jpg
+    alt: "Assembly drawing of the molecule puzzle"
+videos:
+  - file: genesis-vr.mp4
+    title: "Walking through the escape room in VR"
+    poster: genesis-vr.jpg
 ---
 
 ## The challenge
