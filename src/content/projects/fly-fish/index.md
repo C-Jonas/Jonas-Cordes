@@ -7,23 +7,29 @@ client: BS Toys
 team: Mustafa, Morta, Jonas
 status: Completed concept
 summary: A sustainable, gender-inclusive throwing toy for children aged 3 to 10 that mixes play with learning.
-cover: ./prototype.jpg
-coverAlt: Two fabric fish-shaped throwing toys with braided rope handles
+cover: ./cover.jpg
+coverFit: contain
+coverAlt: "Drawing of a stick figure holding the Fly Fish by its rope tail, with the Fly Fish logo"
 brief: Design a toy for children aged 3 to 10, made from sustainable materials, gender inclusive, and combining education with fun.
 tasks: Managing the team and keeping the goals on track, plus a big part of the research and testing. Posters and sketches made in Procreate.
 result: Fly Fish, built in two prototype generations (blue and black), with a use case and a sewing template.
 gallery:
-  - image: ./storyboard.jpg
-    alt: Drawing of a figure in a park swinging the Fly Fish by its rope
-  - image: ./use-case.jpg
-    alt: Sketches showing how a child swings and throws the Fly Fish
-    caption: Use case.
-  - image: ./template.jpg
-    alt: Sewing template with the fish body and wing pieces
-    caption: Building template.
-  - image: ./gen2.jpg
-    alt: Close-up of the black second-generation prototype
-    caption: Prototype Gen 2, black.
+  - image: ./01.jpg
+    alt: "Sketch of how the Fly Fish is thrown and caught"
+  - image: ./02.jpg
+    alt: "Exhibition poster"
+  - image: ./03.jpg
+    alt: "A Fly Fish prototype"
+  - image: ./04.jpg
+    alt: "Cutting the fabric"
+  - image: ./05.jpg
+    alt: "Sewing a fin"
+  - image: ./06.jpg
+    alt: "Both halves of the fish before sewing"
+  - image: ./07.jpg
+    alt: "Filling the fish"
+  - image: ./08.jpg
+    alt: "Prototype with its rope tail"
 ---
 
 ## The brief

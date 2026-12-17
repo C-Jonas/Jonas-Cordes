@@ -5,22 +5,25 @@ order: 5
 year: "2023"
 client: Horti-Innovations
 summary: A steel leveling system that lets horticultural trolleys stand level on uneven ground while carrying their full load.
-cover: ./render.jpg
-coverAlt: Render of a trolley corner with a steel leveling mechanism and a lifting eye
+cover: ./cover.jpg
+coverFit: contain
+coverAlt: "Render of the steel leveling unit with red wheels on the trolley frame"
 brief: Let a horticultural trolley stand level on uneven surfaces while it keeps its maximum weight capacity.
 tasks: Research, project management, and building the prototype (welding and metalwork).
 result: A system built from 3 mm steel with a custom thread that makes raising, leveling and locking the trolley smooth, precise and effortless.
 gallery:
-  - image: ./render-2.jpg
-    alt: Render of the full trolley with leveling systems on its corners
-  - image: ./mechanism-2.jpg
-    alt: Cut-away render of the threaded spindle inside the leveling system
-    caption: Assembly and mechanism.
-  - image: ./test-19.jpg
-    alt: Hands adjusting the leveling system on the prototype trolley
-    caption: Testing the prototype.
-  - image: ./test-22.jpg
-    alt: Jonas turning the crank on the prototype trolley
+  - image: ./01.jpg
+    alt: "Leveling unit render"
+  - image: ./02.jpg
+    alt: "Section view of the spindle"
+  - image: ./03.jpg
+    alt: "Leveling unit mounted on the trolley"
+  - image: ./04.jpg
+    alt: "Leveling unit, side view"
+  - image: ./05.jpg
+    alt: "Detail of the handle"
+  - image: ./06.jpg
+    alt: "Trolley with the leveling unit"
 ---
 
 ## The function

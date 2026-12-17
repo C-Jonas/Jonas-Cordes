@@ -21,6 +21,8 @@ gallery:
   - image: ./plan.jpg
     alt: Floor plan and installation plan of the shop
     caption: From the original plan to the installation plan.
+  - image: ./01.jpg
+    alt: "Exterior render of the shop"
 ---
 
 ## The idea

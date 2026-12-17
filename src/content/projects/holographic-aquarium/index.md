@@ -7,27 +7,24 @@ order: 1
 year: "2025"
 client: Graduation project, for the Aquarium de Paris
 summary: A holographic aquarium display that lets children aged 6 to 14 explore sea slugs and other small marine life up close.
-cover: ./outcome.jpg
-coverAlt: A sea slug on a mossy rock inside a dark holographic display case
+cover: ./cover.jpg
+coverAlt: "A sea slug on a mossy rock inside the dark holographic display, with a glowing feather hologram"
 brief: Aquariums struggle to show small creatures in an engaging way for young visitors. Design an exhibit that improves interaction and learning.
 tasks: "[Your tasks, e.g. research, concept, 3D design, building instructions and visualisation]"
 result: A holographic display, designed as one part of a larger exhibition at the Aquarium de Paris, with do-it-yourself building instructions.
 gallery:
-  - image: ./storyboard.jpg
-    alt: Storyboard sketches of a child bored by a screen, then amazed by a sea slug in the holographic aquarium
-    caption: From "just a screen" to "this is cool".
-  - image: ./concept.jpg
-    alt: Drawing of an adult and child looking into the display window of a tall exhibit cabinet
-    caption: The display as part of the larger exhibition.
-  - image: ./model.jpg
-    alt: Grey 3D model of the display box
-    caption: Final 3D visualisation.
-  - image: ./instructions.jpg
-    alt: Pages of illustrated building instructions for the display box
-    caption: Building instructions make the do-it-yourself build easy and enjoyable.
-  - image: ./outcome-2.jpg
-    alt: The sea slug hologram seen from another angle
-    caption: Stills from a video showing the targeted effect at the Aquarium de Paris.
+  - image: ./01.jpg
+    alt: "Side cut open"
+  - image: ./02.jpg
+    alt: "Parts ordering"
+  - image: ./03.jpg
+    alt: "Exploded view 3"
+  - image: ./04.jpg
+    alt: "Exploded view 1"
+  - image: ./05.jpg
+    alt: "Concept sketch, visitor story"
+  - image: ./06.jpg
+    alt: "Concept sketch, exhibit"
 ---
 
 ## The challenge

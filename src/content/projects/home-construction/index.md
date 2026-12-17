@@ -11,13 +11,20 @@ tasks: Architectural planning and construction.
 result: "[What was built, and what you learned]"
 placeholder: true
 gallery:
-  - image: ./plans.jpg
-    alt: Architectural drawings with floor plans, a section and the elevations
-    caption: Architectural plans.
-  - image: ./dormer.jpg
-    alt: The new dormer with large windows framed in timber during construction
-  - image: ./attic.jpg
-    alt: The finished attic room with white walls and new windows
+  - image: ./01.jpg
+    alt: "The attic before the renovation"
+  - image: ./02.jpg
+    alt: "Planning the attic bathroom on site"
+  - image: ./03.jpg
+    alt: "Attic bathroom, shell construction"
+  - image: ./04.jpg
+    alt: "Building the loggia"
+  - image: ./05.jpg
+    alt: "The attic after plastering"
+  - image: ./06.jpg
+    alt: "Building the kitchen"
+  - image: ./07.jpg
+    alt: "Paving the courtyard"
 ---
 
 ## About

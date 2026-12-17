@@ -6,24 +6,41 @@ year: "2024–2025"
 client: Minor at the Living Labs, The Hague University of Applied Sciences
 status: In progress
 summary: Developing a Formula Student race car from scratch for the next season, with a new chassis, aerodynamics, suspension and engine setup.
-cover: ./car.jpg
-coverAlt: 3D model of a grey Formula Student race car with front and rear wings
+cover: ./cover.jpg
+coverFit: contain
+coverAlt: "Render of the Formula Student car from the back, with its rear wing and diffuser"
 brief: Develop a Formula Student race car for the next season, fully from scratch.
 tasks: Leading and managing the team, consulting on technical questions, and building and designing in 3D.
 result: "[What the car or your part became, once finished]"
 gallery:
-  - image: ./team.jpg
-    alt: Team members standing next to a Formula Student car at an event
-  - image: ./chassis.jpg
-    alt: 3D model of the tubular space-frame chassis
-    caption: The new chassis.
-  - image: ./airflow.jpg
-    alt: Front view of the car model with coloured arrows showing simulated airflow
-    caption: Airflow simulation of the aerodynamics.
-  - image: ./aero-package.jpg
-    alt: 3D model of the car with its full wing package
-  - image: ./sketches.jpg
-    alt: Hand sketches of the car layout and chassis
+  - image: ./01.jpg
+    alt: "Jonas with the team at the car"
+  - image: ./02.jpg
+    alt: "Chassis sketches"
+  - image: ./03.jpg
+    alt: "Aerodynamics sketches"
+  - image: ./04.jpg
+    alt: "Render, front view"
+  - image: ./05.jpg
+    alt: "Render, front three-quarter view"
+  - image: ./06.jpg
+    alt: "Render, left side"
+  - image: ./07.jpg
+    alt: "Render, top view"
+  - image: ./08.jpg
+    alt: "Render, back view"
+  - image: ./09.jpg
+    alt: "Render, right side"
+  - image: ./10.jpg
+    alt: "CAD model of the chassis with wheels"
+  - image: ./11.jpg
+    alt: "CAD model with the aero package, front"
+  - image: ./12.jpg
+    alt: "CAD model with the aero package, rear"
+  - image: ./13.jpg
+    alt: "CAD model, underside and diffuser"
+  - image: ./14.jpg
+    alt: "CAD model, top view"
 ---
 
 ## The project
