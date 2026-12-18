@@ -3,14 +3,23 @@ title: Summer house
 category: personal
 order: 6
 year: "2025"
-summary: "[Placeholder] Designing a summer house, from the building application drawings to a walk-through 3D model."
+summary: "A renovation and conversion concept that gets the most out of an existing house on a 1,000 m² hillside plot."
 cover: ./cover.jpg
 coverAlt: "Render of a white modern house on a slope, with a garage in the base and a terrace"
-brief: "[What the summer house is for and who it is for]"
-tasks: "[Your tasks, e.g. floor plans, building application, 3D model and walk-through]"
-result: "[Where the project stands now]"
-placeholder: true
+brief: "My family bought an existing house on a hillside plot of about 1,000 m². The goal is to develop the building as far as possible without giving up its existing foundation walls."
+tasks: "Developing the architectural and spatial concept, working out options for extending the house, and dealing with the planning rules."
+result: "The project is in its fifth concept phase. A change to the local development plan has opened up much bigger design possibilities."
 gallery:
+  - image: ./15.jpg
+    alt: "The existing house from the driveway, with site measurements"
+  - image: ./16.jpg
+    alt: "Measuring the side of the existing house"
+  - image: ./17.jpg
+    alt: "The garden side of the existing house"
+  - image: ./18.jpg
+    alt: "The existing house next to the terrace, with measurements"
+  - image: ./19.jpg
+    alt: "The existing house from above, after clearing the garden"
   - image: ./01.jpg
     alt: "The house seen from the driveway"
   - image: ./02.jpg
@@ -45,6 +54,20 @@ videos:
     poster: summer-house-walkthrough.jpg
 ---
 
-## The project
+## A renovation and conversion concept for an existing house
 
-[Describe the summer house: the idea, how you designed it, and what happens next.]
+The summer house is a current family project. We bought an existing house on a hillside plot of around 1,000 square metres. The goal is to develop the building as far as possible and use the full potential of the plot, without giving up the existing foundation walls.
+
+## My role
+
+My job is to develop the architectural and spatial concept and to work out different ways of developing the existing building. The central question is how to make good use of the structure that is already there and extend it with targeted building work.
+
+## Planning rules
+
+The project is now in its fifth concept phase. Along the way we had to deal with several planning law challenges. In particular, the existing local development plan at first severely limited what we could design.
+
+By working through the planning rules in depth and developing different solutions, we eventually achieved a change to the development plan. It came as part of a larger change for the surrounding area that also takes our plot into account, and it laid the groundwork for the further planning. This now opens up much bigger design and building possibilities for the original idea.
+
+## What happens next
+
+My focus is still on the concept, improving the floor plans and working out the future building work. What makes this project special is getting the most out of an existing building, and using what is already there as the basis for the new architecture.

@@ -36,13 +36,30 @@ videos:
   - file: flyfish.mp4
     title: "Throwing the Fly Fish"
     poster: flyfish.jpg
+downloads:
+  - file: design-brief.pdf
+    label: "Design brief"
 ---
 
 ## The brief
 
-Our client is BS Toys, a Dutch company that creates toys for kids from sustainable materials. BS Toys asked for a toy design for children aged 3 to 10. The toy must be made from sustainable materials and be gender inclusive, which also fits the client's brand identity.
+Our client was BS Toys, a Dutch company that makes toys for children from sustainable materials. BS Toys asked us to design a new toy for children. It had to be made from sustainable materials and be gender inclusive, to fit the client's brand. Combining education and fun was important to the client and to us.
 
-Another important aspect, for our client as well as for us, was combining educational and fun elements in our product.
+## The problem
+
+Children need toys that stimulate and entertain them. At the playground they want new, original and fun toys, because they get bored easily. They often want active toys that let them move and use up their energy, which also helps them develop their motor skills. The toy had to be safe and easy to use, so that it doesn't need constant supervision by parents.
+
+## Requirements
+
+- Made from non-toxic, sustainable materials and free of electronics
+- No sharp edges and no small parts that could be swallowed
+- Strong enough to last more than three years of play
+- Production cost under €8 and a retail price under €50
+- Encourages movement, creativity and imagination, and can be played in more than one way
+
+## Our vision
+
+A new, original, high-quality active toy for children aged 5 to 10 that gets them moving. It should change the way children learn while playing outside, while being completely safe to use without supervision.
 
 ## My role
 
