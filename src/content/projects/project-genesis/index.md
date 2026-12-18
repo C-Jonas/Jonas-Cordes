@@ -64,11 +64,30 @@ videos:
   - file: genesis-vr.mp4
     title: "Walking through the escape room in VR"
     poster: genesis-vr.jpg
+downloads:
+  - file: design-brief.pdf
+    label: "Design brief"
+  - file: the-story.pdf
+    label: "The story"
+  - file: clue-video-scripts.pdf
+    label: "Scripts for the clue videos"
 ---
 
-## The challenge
+## The problem
 
-The challenge was to develop an engaging and interactive educational escape room, primarily for MBO students and possibly company employees, to spark their interest in the energy transition. It focuses on hydrogen as a renewable energy source.
+Learning is becoming less and less attractive. Materials and tools are often outdated, and teaching methods don't appeal enough to today's students to make them want to dive into a new topic. Meanwhile, CO₂ emissions keep harming the environment and our future way of life.
+
+## The design challenge
+
+Develop an engaging and interactive educational escape room, mainly for MBO students and possibly company employees, that sparks their interest in the energy transition, with a focus on hydrogen as a renewable energy source.
+
+## The solution
+
+The escape room covers five learning goals: the periodic table, molecular structure, pipe installation, the green energy cycle of hydrogen, and electrolysis. To make it mobile, it is built into an enclosed trailer of 7 × 2.5 m, giving 17.5 m² for the room layout. A car with a towing capacity of 2.5 t can pull it, so the room can be set up at different locations.
+
+## Our vision
+
+A world where schools and companies learn about hydrogen in an entertaining way, helping it become one of the pillars of sustainability and renewable energy.
 
 ## My role
 

@@ -35,17 +35,35 @@ gallery:
   - image: ./11.jpg
     alt: "Concept sketches of the bike and its features"
 downloads:
+  - file: design-brief.pdf
+    label: "Design brief"
+  - file: design-diary.pdf
+    label: "Design diary"
   - file: poster.pdf
     label: "Project poster"
   - file: final-client-presentation.pptx
     label: "Final client presentation"
 ---
 
-## The brief
+## The assignment
 
-Our client was Ten:07, a Dutch company that creates cargo bikes. Ten:07 asked our team to design a versatile long-tail cargo bike suitable for everyday use by young families: school drop-offs, grocery shopping and other daily errands.
+Design a long-tail cargo bike for families that expands Ten:07's current range. The new design must be easy to make for the client's partner factory.
 
-The design should match Ten:07's existing model in its looks, while prioritising functionality, safety and convenience for the users.
+## The problem
+
+In the cities of Western Europe, families looking for an alternative to the car often struggle to find a solution that balances practicality, comfort and simple manufacturing. Parents and children need a way of getting around that reduces their reliance on the car and fits city life. The bike is aimed at modern families in countries like France, Germany, the Netherlands and Belgium.
+
+## Requirements
+
+- Carries 1 to 3 children and up to 200 kg in total, with a front storage area of 400 × 400 mm
+- Fits riders from 150 to 190 cm tall, with a low entrance under 50 cm
+- 20-inch wheels and compatible with a Shimano electric motor
+- A simple frame with few tubes, for easy manufacturing
+- Between 185 and 200 cm long, under 30 kg, and a retail price of €4,000 to €5,000
+
+## Our vision
+
+Help change how families get around Western European cities with an innovative, sustainable long-tail cargo bike that puts quality, simplicity, repairability and sustainability first.
 
 ## Colour choices
 

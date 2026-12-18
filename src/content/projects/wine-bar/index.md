@@ -3,13 +3,13 @@ title: Vinum Cordes wine bar
 category: personal
 order: 3
 year: "2022"
-summary: Turning a former hairdresser and fishing shop into a wine bar, built by my family and me and run by my mother.
+summary: "A complete renovation that turned a former hairdresser and fishing shop into my mother's wine shop, from the interior concept to the building work."
 cover: ./cover.jpg
 coverFit: contain
 coverAlt: "Newspaper article about the opening of Vinum Cordes, with the owner in front of the wine shelves"
-brief: The building used to be a hairdresser and then a fishing shop. We turned it into a wine bar.
-tasks: Everything from the first floor plans to the installation plans, and the construction.
-result: Vinum Cordes, a wine bar and wine shop operated by my mother.
+brief: "At the start of the pandemic we bought a former commercial building full of small, separate rooms. The goal was to make my mother's dream of her own wine shop come true."
+tasks: "The interior concept, the layout and the architectural drawings, the electrical plan, and much of the building work myself: demolition, foundations, columns, drains and the terrace."
+result: "Vinum Cordes, my mother's wine shop on the ground floor, with two holiday flats on the floors above."
 featured: true
 gallery:
   - image: ./01.jpg
@@ -58,12 +58,32 @@ gallery:
     alt: "Waste-water plan"
 ---
 
-## About
+## Renovation, interior design and building work
 
-In all my free-time projects, my family and I do as much as we can ourselves: from the idea, through planning and building, all the way to finishing the project.
+At the start of the coronavirus pandemic we bought an existing building that had been used for business. Over the years it had been a hairdresser's and a fishing shop, among other things. It was made up of many small, separate rooms that didn't suit what we had in mind.
 
-The house was previously a hairdresser and then a fishing shop. Then it became a wine bar, built by my family and me and run by my mother.
+The goal was to make my mother's dream of her own wine shop come true. The building was renovated completely and rethought from scratch. The work began with taking up old floors and removing old fittings, and step by step it grew into a much bigger redesign of the whole ground floor.
+
+## Concept and plans
+
+I developed the new interior concept, planned the layout and drew the architectural plans. The small rooms were to make way for an open, generous space. To do that, several existing walls had to come out, and structural measures had to be planned: preparing new foundations and setting new columns to keep the floors above stable.
+
+## Building it ourselves
+
+Besides the design and planning, I did a lot of the hands-on work. We did much of it ourselves, from demolition and removing the rubble to pouring the foundations, setting the columns and many interior jobs.
+
+Most of the building services were renewed too, including preparing and laying new drainage pipes and planning the electrics. Based on my electrical plan, I drew a wiring diagram showing the sockets, circuits and lighting. We did the wiring and the preparation ourselves. Specialist firms made the final connections, installed the main fuse box and did the official inspection.
+
+## The interior
+
+Next came rebuilding and designing the interior: drywall, new doors, and furniture and joinery work. We designed the interior together with friends. Besides painting and custom wall designs, we worked with a carpenter on made-to-measure furniture and cabinets. The wine shop also got a new visual identity, with a logo designed with the help of a marketing specialist.
 
 ## The terrace
 
-In front of the bar we also planned and built a wooden terrace: from a first hand sketch and a 3D model to the steel substructure and the decking.
+We also changed the outside of the building. An important part was planning and building a new terrace in front of it. I developed several design concepts, drew the plans and agreed the materials with the carpenter. We then built, anchored and installed the terrace ourselves.
+
+On the floors above, the work was mostly limited to renewing some electrics for the existing holiday flats.
+
+## The result
+
+Today the ground floor is home to the Vinum Cordes wine shop, and the two floors above are holiday flats. The project combined a completely new concept for a shop interior with a lot of planning, technical and hands-on work of our own. Above all, it brought together my own planning, building it myself and coordinating with different specialist firms.

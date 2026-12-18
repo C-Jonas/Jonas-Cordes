@@ -24,7 +24,30 @@ gallery:
     alt: "Detail of the handle"
   - image: ./06.jpg
     alt: "Trolley with the leveling unit"
+downloads:
+  - file: design-brief.pdf
+    label: "Design brief"
 ---
+
+## The brief
+
+Our client was Horti-Innovations, a Dutch company that develops hardware for the horticulture industry, such as trolleys, carts, storage systems and accessories. Its aim is to make greenhouse and warehouse work more efficient, sustainable and productive.
+
+## The problem
+
+Horti-Innovations had serious problems with the stability of its most popular trolleys, the Danish trolleys. The existing brake didn't do its job well, and uneven loading made the trolleys rock. In shops and on pavements full of cracks and bumps, a rocking trolley can spoil the water distribution for the plants and even tip over.
+
+## Requirements
+
+- Fits every trolley built on the Danish trolley platform and is sold separately
+- Raises a trolley of 80 kg by up to 15 cm, adjustable in steps of 2 mm
+- Also holds the trolley in place, like a brake
+- Made from the supplier's existing materials and costs about as much as the current brake
+- Can be operated with work shoes and gloves, and keeps working in dirty and wet conditions
+
+## Our mission
+
+Build the simplest, most affordable leveling system for Horti-Innovations, while keeping it profitable to make and as durable as possible.
 
 ## The function
 
