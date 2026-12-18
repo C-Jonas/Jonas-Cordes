@@ -1,15 +1,14 @@
 ---
-title: Engine swap and oldtimer restoration
+title: "Cars: repair, restoration and engine swaps"
 category: personal
 order: 5
 year: "2021"
-summary: Swapping an engine and restoring a classic car in our home garage.
+summary: "Repairing, restoring and modifying classic cars myself, from rust and crash damage to a complete engine swap."
 cover: ./cover.jpg
 coverAlt: "A silver Porsche 944 with its doors open on a gravel lot"
-brief: "[Which car it was and why you started]"
-tasks: "[What you took apart, repaired and rebuilt]"
-result: "[Where the car is now and what you learned]"
-placeholder: true
+brief: "A passion for cars that started in our own garage: keeping classic cars on the road and making them better than before."
+tasks: "Everything myself: diagnosis, repairs, bodywork and rust repair, rebuilding parts cars, and swapping and wiring a complete engine."
+result: "Cars that run, drive and look the way they should, and a deep, self-taught technical understanding of everything with an engine."
 gallery:
   - image: ./01.jpg
     alt: "The Porsche parked by the shed"
@@ -39,6 +38,14 @@ gallery:
     alt: "Old and new engine side by side"
 ---
 
-## The project
+## Learning by doing
 
-[Describe the engine swap and the restoration.]
+Cars have been my passion for as long as I can remember. I repair, restore and modify them, and I do the work myself. Nobody taught me how: I learned it step by step in our own garage, by taking things apart, understanding how they work and putting them back together better than before.
+
+## Everything myself
+
+No two jobs are the same. I track down faults, replace worn parts, fix crash damage and cut out and repair rust. I bring in parts cars and strip them down for what can be used again. The biggest project so far was a complete engine swap: lifting the old engine out, preparing the engine bay, fitting the new engine and wiring it up until it ran.
+
+## Technical understanding
+
+Working this way has given me an outstanding technical understanding of cars, from mechanics and electrics to bodywork. When something goes wrong, I want to know why, and I don't stop until it is fixed properly. The same hands-on curiosity and problem solving drive my work as an engineer.
