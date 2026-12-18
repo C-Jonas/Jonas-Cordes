@@ -1,5 +1,5 @@
 ---
-title: "Autos: Reparatur, Restaurierung und Motortausch"
+title: Autoreparatur und Restaurierung
 summary: "Oldtimer selbst reparieren, restaurieren und umbauen, von Rost und Unfallschäden bis zum kompletten Motortausch."
 coverAlt: "Ein silberner Porsche 944 mit offenen Türen auf einem Schotterplatz"
 brief: "Eine Leidenschaft für Autos, die in unserer eigenen Garage begann: Oldtimer auf der Straße halten und besser machen als zuvor."
