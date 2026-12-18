@@ -1,5 +1,5 @@
 ---
-title: "Cars: repair, restoration and engine swaps"
+title: Car repair and restoration
 category: personal
 order: 5
 year: "2021"

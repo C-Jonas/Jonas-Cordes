@@ -38,7 +38,7 @@ const meta = [
   <article>
     <header class="hero narrow center">
       <p class="eyebrow">{section}{d.year && ` · ${d.year}`}</p>
-      <h1 class="display">{d.title}</h1>
+      <h1 class:list={['display', d.title.length > 22 ? 'long' : d.title.length > 11 && 'mid']}>{d.title}</h1>
       {site.showPlaceholderNotes && d.placeholder && <p class="note">{t.draftByJonas}</p>}
       <p class="sub">{clean(d.summary)}</p>
       {meta.length > 0 && (
@@ -191,5 +191,6 @@ const meta = [
     .story { font-size: 19px; padding: 56px 22px 72px; }
     .ncopy { padding: 40px 28px 0; }
     .lright a:first-child { display: none; }
+    .lname { font-size: 16px; white-space: normal; line-height: 1.2; text-wrap: balance; }
   }
 </style>
