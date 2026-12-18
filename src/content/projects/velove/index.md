@@ -4,11 +4,11 @@ category: personal
 order: 1
 year: "2024"
 client: "A bike shop owner in the Netherlands"
-summary: "An interior and shop concept that combines a bike workshop, an e-bike store and a café."
+summary: "An interior and shop concept that brings together a bike workshop, an e-bike store and a café."
 cover: ./cover.jpg
 coverAlt: "Render of the café corner of the bike shop, framed by the leaves of an indoor tree"
-brief: "A bike shop owner planned a new store combining a bike workshop and an e-bike store with a café, where customers can have their bike repaired, learn about e-bikes and enjoy a coffee."
-tasks: "Turning his ideas into an interior and shop concept: six to seven layout concepts, the floor space split, and the 2D and 3D drawings."
+brief: "A bike shop owner was planning a new store that combines a bike workshop and an e-bike shop with a café, where customers can get their bike repaired, find out about e-bikes and enjoy a coffee."
+tasks: "Turning his ideas into an interior and shop concept: six or seven layout concepts, the split of the floor space, and the 2D and 3D drawings."
 result: "Several worked-out concepts with floor and installation plans and renders. After my studies I handed the project to a local architect."
 featured: true
 gallery:
@@ -37,26 +37,26 @@ gallery:
     alt: "Floor plan with the space distribution"
 ---
 
-## An interior and shop concept for an e-bike and coffee shop
+## A shop concept for bikes, e-bikes and coffee
 
-This collaboration started while I was living in the Netherlands. On a visit to a bike shop I got talking to the owner, who was planning to open another store at the time.
+This project started while I was living in the Netherlands. Visiting a bike shop, I got talking to the owner, who was planning to open a second store.
 
-His idea was a new kind of business that combines a bike workshop and an e-bike store with a café. Customers would be able to have their bike repaired, learn about e-bikes and have a coffee in a pleasant atmosphere at the same time.
+His idea was a new kind of business that combines a bike workshop and an e-bike store with a café. Customers could get their bike repaired, find out about e-bikes and enjoy a coffee in a relaxed atmosphere, all in one place.
 
-Our first conversation turned into a collaboration in which I translated his ideas into a concrete interior and shop concept.
+That first conversation turned into a collaboration, and I turned his ideas into a concrete interior and shop concept.
 
 ## The concepts
 
-I started by getting to know his ideas and the practical needs of the new shop in depth. From there I developed different spatial and design solutions.
+I started by getting to know his ideas and the practical needs of the new shop in detail. From there I developed a range of layout and design solutions.
 
-In total I created six to seven different interior concepts. Each covered the layout, the furniture and the design of the different areas. A key focus was dividing the available space between the bike workshop, the e-bike showroom and the café and sales area.
+In total I created six or seven interior concepts, each covering the layout, the furniture and the design of every area. A key focus was dividing the available space between the bike workshop, the e-bike showroom and the café and sales area.
 
-How much of the floor each area got, and how it was used, was crucial for the business model. The challenge was to balance the different uses without one area getting in the way of another.
+How much floor space each area got, and how it was used, was crucial to the business model. The challenge was to balance the different uses so that no area got in the way of another.
 
 ## My role
 
 I presented the designs to the client and we developed them further together. My work covered the concept development and the 2D and 3D presentation of the different options.
 
-When my studies in the Netherlands ended, I handed the project over to a young local architect, who took the planning and building forward.
+When my studies in the Netherlands came to an end, I handed the project over to a young local architect, who took the planning and construction forward.
 
-The project shows how I turn a business idea into a functional, well-designed space that meets both the spatial and the commercial needs of a business model.
+The project shows how I turn a business idea into a functional, well-designed space that meets both the spatial and the commercial needs of the business.

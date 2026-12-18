@@ -4,18 +4,18 @@ category: university
 order: 3
 year: "2024"
 client: Ten:07
-summary: A versatile long-tail cargo bike for young families, for school drop-offs, grocery shopping and other daily errands.
+summary: A versatile long-tail cargo bike that young families can use for the school run, grocery shopping and other everyday errands.
 cover: ./cover.jpg
 coverFit: contain
 coverAlt: "Render of a yellow long-tail cargo bike on an orange background"
-brief: Design a versatile long-tail cargo bike for young families that matches Ten:07's existing model and puts functionality, safety and convenience first.
-tasks: Research, creating an ideation template for our package design, and time management.
-result: A final design with an e-drive train, a back rack for two children and colours inspired by the brand's banana story.
+brief: Design a versatile long-tail cargo bike for young families that fits alongside Ten:07's existing model and puts function, safety and comfort first.
+tasks: Research, building an ideation template for our design package, and time management.
+result: A final design with an electric drivetrain, a rear rack for two children and colours inspired by the brand's banana story.
 gallery:
   - image: ./01.jpg
     alt: "Render on a dark background"
   - image: ./02.jpg
-    alt: "Render, front three-quarter view"
+    alt: "Render, three-quarter front view"
   - image: ./03.jpg
     alt: "Detail of the mid-drive motor"
   - image: ./04.jpg
@@ -47,28 +47,28 @@ downloads:
 
 ## The assignment
 
-Design a long-tail cargo bike for families that expands Ten:07's current range. The new design must be easy to make for the client's partner factory.
+Design a long-tail cargo bike for families that extends Ten:07's current range. The new design has to be easy to produce for the client's partner factory.
 
 ## The problem
 
-In the cities of Western Europe, families looking for an alternative to the car often struggle to find a solution that balances practicality, comfort and simple manufacturing. Parents and children need a way of getting around that reduces their reliance on the car and fits city life. The bike is aimed at modern families in countries like France, Germany, the Netherlands and Belgium.
+In Western European cities, families looking for an alternative to the car often can't find one that balances practicality, comfort and simple manufacturing. Parents and children need a way to get around that makes them less dependent on the car and suits city life. The bike is aimed at modern families in countries such as France, Germany, the Netherlands and Belgium.
 
 ## Requirements
 
-- Carries 1 to 3 children and up to 200 kg in total, with a front storage area of 400 × 400 mm
-- Fits riders from 150 to 190 cm tall, with a low entrance under 50 cm
-- 20-inch wheels and compatible with a Shimano electric motor
-- A simple frame with few tubes, for easy manufacturing
-- Between 185 and 200 cm long, under 30 kg, and a retail price of €4,000 to €5,000
+- Carries 1 to 3 children and up to 200 kg in total, with a 400 × 400 mm storage area at the front
+- Fits riders from 150 to 190 cm tall, with a step-through height under 50 cm
+- 20-inch wheels, compatible with a Shimano e-bike motor
+- A simple frame with few tubes, so it's easy to manufacture
+- 185 to 200 cm long, under 30 kg, and a retail price of €4,000 to €5,000
 
 ## Our vision
 
-Help change how families get around Western European cities with an innovative, sustainable long-tail cargo bike that puts quality, simplicity, repairability and sustainability first.
+Help change the way families get around Western European cities with an innovative, sustainable long-tail cargo bike built on quality, simplicity, repairability and sustainability.
 
 ## Colour choices
 
-Our client's brand is based on a banana and donkey story. This led us to use the colours a banana has in its lifetime, from green to yellow to orange and finally to brown.
+Our client's brand is built around a story about a banana and a donkey. So we used the colours a banana goes through as it ripens: from green to yellow, then orange and finally brown.
 
 ## My role
 
-My tasks were research, creating an ideation template for our package design, and time management.
+I was responsible for research, built an ideation template for our design package, and managed our time.

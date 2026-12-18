@@ -8,9 +8,9 @@ summary: A steel leveling system that lets horticultural trolleys stand level on
 cover: ./cover.jpg
 coverFit: contain
 coverAlt: "Render of the steel leveling unit with red wheels on the trolley frame"
-brief: Let a horticultural trolley stand level on uneven surfaces while it keeps its maximum weight capacity.
+brief: Make a horticultural trolley stand level on uneven ground without losing any of its load capacity.
 tasks: Research, project management, and building the prototype (welding and metalwork).
-result: A system built from 3 mm steel with a custom thread that makes raising, leveling and locking the trolley smooth, precise and effortless.
+result: A system made from 3 mm steel with a custom thread, so the trolley can be raised, leveled and locked smoothly, precisely and with little effort.
 gallery:
   - image: ./01.jpg
     alt: "Leveling unit render"
@@ -31,32 +31,32 @@ downloads:
 
 ## The brief
 
-Our client was Horti-Innovations, a Dutch company that develops hardware for the horticulture industry, such as trolleys, carts, storage systems and accessories. Its aim is to make greenhouse and warehouse work more efficient, sustainable and productive.
+Our client was Horti-Innovations, a Dutch company that develops equipment for the horticulture industry, from trolleys and carts to storage systems and accessories. Its goal is to make work in greenhouses and warehouses more efficient, sustainable and productive.
 
 ## The problem
 
-Horti-Innovations had serious problems with the stability of its most popular trolleys, the Danish trolleys. The existing brake didn't do its job well, and uneven loading made the trolleys rock. In shops and on pavements full of cracks and bumps, a rocking trolley can spoil the water distribution for the plants and even tip over.
+Horti-Innovations was having serious stability problems with its best-selling trolley, the Danish trolley. The existing brake didn't work well, and uneven loads made the trolleys rock. In shops and on cracked, bumpy pavements, a rocking trolley can disrupt the watering of the plants or even tip over.
 
 ## Requirements
 
-- Fits every trolley built on the Danish trolley platform and is sold separately
-- Raises a trolley of 80 kg by up to 15 cm, adjustable in steps of 2 mm
-- Also holds the trolley in place, like a brake
-- Made from the supplier's existing materials and costs about as much as the current brake
-- Can be operated with work shoes and gloves, and keeps working in dirty and wet conditions
+- Fits every trolley built on the Danish trolley platform and is sold as an add-on
+- Raises an 80 kg trolley by up to 15 cm, adjustable in 2 mm steps
+- Also works as a brake to hold the trolley in place
+- Uses the supplier's existing materials and costs about the same as the current brake
+- Can be operated in work boots and gloves, and keeps working when dirty or wet
 
 ## Our mission
 
-Build the simplest, most affordable leveling system for Horti-Innovations, while keeping it profitable to make and as durable as possible.
+Build the simplest, most affordable leveling system for Horti-Innovations, while keeping it profitable to produce and as durable as possible.
 
 ## The function
 
-The system lets the trolley stand level on uneven surfaces while sustaining its maximum weight capacity.
+The system keeps the trolley level on uneven ground while it carries its full load.
 
 ## The design
 
-Built from 3 mm steel, the system lets the people who use horticultural trolleys every day raise them smoothly and precisely and lock them in place. The custom thread makes leveling effortless, and the slim profile blends in with the Horti-Innovations look.
+Made from 3 mm steel, the system lets the people who work with these trolleys every day raise them smoothly and precisely and lock them in place. The custom thread makes leveling effortless, and the slim profile matches the Horti-Innovations look.
 
 ## My role
 
-My tasks in this project were research, project management and building the prototype, including welding and metalwork.
+I was responsible for the research and project management, and I built the prototype, including the welding and metalwork.

@@ -1,16 +1,16 @@
 ---
 title: Sommerhaus
-summary: Ein Sanierungs- und Umbaukonzept, das das Maximum aus einem Bestandsgebäude auf einem rund 1.000 m² großen Hanggrundstück herausholt.
+summary: Ein Sanierungs- und Umbaukonzept, das aus einem Bestandshaus auf einem rund 1.000 m² großen Hanggrundstück das Maximum herausholt.
 coverAlt: "Rendering eines weißen modernen Hauses am Hang, mit Garage im Sockel und einer Terrasse"
-brief: Meine Familie hat ein bestehendes Wohnhaus auf einem rund 1.000 m² großen Hanggrundstück erworben. Ziel ist es, das Gebäude bestmöglich weiterzuentwickeln, ohne die bestehenden Grundmauern aufzugeben.
-tasks: Entwicklung des architektonischen und räumlichen Konzepts, Ausarbeitung von Erweiterungsmöglichkeiten und die Auseinandersetzung mit dem Baurecht.
-result: Das Projekt ist in der fünften Konzeptphase. Eine Änderung des Bebauungsplans eröffnet inzwischen deutlich größere Gestaltungsmöglichkeiten.
+brief: Meine Familie hat ein Wohnhaus auf einem rund 1.000 m² großen Hanggrundstück gekauft. Das Haus soll sich so weit wie möglich weiterentwickeln, die alten Grundmauern bleiben dabei stehen.
+tasks: Architektur- und Raumkonzept entwickeln, Möglichkeiten für Erweiterungen ausarbeiten und sich mit dem Baurecht auseinandersetzen.
+result: Das Projekt steckt in der fünften Konzeptphase. Ein geänderter Bebauungsplan eröffnet inzwischen deutlich mehr Gestaltungsspielraum.
 captions:
-  - "Das Bestandsgebäude von der Einfahrt, mit Aufmaß"
-  - "Aufmaß an der Seite des Bestandsgebäudes"
-  - "Die Gartenseite des Bestandsgebäudes"
-  - "Das Bestandsgebäude neben der Terrasse, mit Aufmaß"
-  - "Das Bestandsgebäude von oben, nach dem Freischneiden des Gartens"
+  - "Der Bestand von der Einfahrt aus, mit Aufmaß"
+  - "Aufmaß an der Hausseite"
+  - "Die Gartenseite des Bestands"
+  - "Der Bestand neben der Terrasse, mit Aufmaß"
+  - "Der Bestand von oben, nachdem der Garten freigeschnitten war"
   - "Das Haus von der Einfahrt aus"
   - "Das Haus am Hang, von der Seite"
   - "Haus und Terrasse von oben"
@@ -29,20 +29,20 @@ videoTitles:
   - "Rundgang durch das 3D-Modell"
 ---
 
-## Entwicklung eines Sanierungs- und Umbaukonzepts für ein Bestandsgebäude
+## Ein Bestandshaus neu gedacht
 
-Das Sommerhaus ist ein aktuelles Familienprojekt, bei dem ein bestehendes Wohngebäude auf einem rund 1.000 Quadratmeter großen Hanggrundstück erworben wurde. Ziel ist es, das vorhandene Gebäude bestmöglich weiterzuentwickeln und das räumliche Potenzial des Grundstücks auszuschöpfen, ohne die bestehenden Grundmauern aufzugeben.
+Das Sommerhaus ist ein aktuelles Familienprojekt. Wir haben ein Wohnhaus auf einem rund 1.000 Quadratmeter großen Hanggrundstück gekauft. Das Ziel: das Gebäude so weit wie möglich weiterentwickeln und das Potenzial des Grundstücks voll ausschöpfen, ohne die alten Grundmauern aufzugeben.
 
 ## Meine Rolle
 
-Meine Aufgabe besteht darin, das architektonische und räumliche Konzept zu entwickeln und verschiedene Möglichkeiten zur Weiterentwicklung des Bestandsgebäudes auszuarbeiten. Dabei steht insbesondere die Frage im Mittelpunkt, wie sich die vorhandene Gebäudestruktur sinnvoll nutzen und durch gezielte bauliche Maßnahmen erweitern lässt.
+Ich entwickle das architektonische und räumliche Konzept und arbeite verschiedene Möglichkeiten aus, das Haus weiterzuentwickeln. Im Mittelpunkt steht die Frage, wie wir die vorhandene Bausubstanz sinnvoll nutzen und mit gezielten Maßnahmen erweitern können.
 
 ## Baurecht
 
-Das Projekt befindet sich mittlerweile in der fünften Konzeptphase. Im Laufe der Planung mussten verschiedene baurechtliche Herausforderungen berücksichtigt werden. Insbesondere die Vorgaben des bestehenden Bebauungsplans schränkten die ursprünglichen Gestaltungsmöglichkeiten zunächst erheblich ein.
+Inzwischen sind wir in der fünften Konzeptphase. Auf dem Weg dorthin mussten wir einige baurechtliche Hürden nehmen. Vor allem der bestehende Bebauungsplan hat uns anfangs stark eingeschränkt.
 
-Durch die intensive Auseinandersetzung mit den baurechtlichen Rahmenbedingungen und die Entwicklung verschiedener Lösungsansätze konnte schließlich eine Änderung des Bebauungsplans erreicht werden. Im Zusammenhang mit einer größeren Änderung des Bebauungsplans im umliegenden Bereich, die auch die Interessen unseres Grundstücks berücksichtigt, wurden damit wesentliche Voraussetzungen für die weitere Planung geschaffen. Dadurch eröffnen sich mittlerweile deutlich größere gestalterische und bauliche Möglichkeiten, um das ursprüngliche Vorhaben umzusetzen.
+Wir haben uns intensiv mit den Vorgaben beschäftigt und verschiedene Lösungen entwickelt. Am Ende wurde der Bebauungsplan geändert, im Rahmen einer größeren Änderung für die Umgebung, die auch unser Grundstück berücksichtigt. Damit war der Weg für die weitere Planung frei, und wir haben heute deutlich mehr Spielraum, um unsere ursprüngliche Idee umzusetzen.
 
 ## Wie es weitergeht
 
-Aktuell liegt mein Schwerpunkt weiterhin auf der konzeptionellen Entwicklung, der Optimierung der Grundrissgestaltung und der Ausarbeitung der zukünftigen baulichen Maßnahmen. Die Besonderheit dieses Projekts liegt darin, das Maximum aus einem vorhandenen Gebäude herauszuholen und gleichzeitig die bestehenden baulichen Gegebenheiten als Grundlage der neuen Architektur zu nutzen.
+Mein Schwerpunkt liegt weiter auf dem Konzept: die Grundrisse verfeinern und die nächsten Bauschritte planen. Das Besondere an diesem Projekt ist, aus einem bestehenden Haus das Maximum herauszuholen und das Vorhandene zur Grundlage der neuen Architektur zu machen.

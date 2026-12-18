@@ -1,19 +1,19 @@
 ---
 team: Mustafa, Morta, Jonas
 status: Abgeschlossenes Konzept
-summary: Ein nachhaltiges, geschlechtsneutrales Wurfspielzeug für Kinder von 3 bis 10 Jahren, das Spielen und Lernen verbindet.
+summary: Ein nachhaltiges Wurfspielzeug für Mädchen und Jungen von 3 bis 10 Jahren, bei dem Kinder spielerisch lernen.
 coverAlt: "Zeichnung einer Strichfigur, die den Fly Fish an seinem Seilschwanz hält, mit dem Fly-Fish-Logo"
-brief: Ein Spielzeug für Kinder von 3 bis 10 Jahren entwerfen, aus nachhaltigen Materialien, geschlechtsneutral und mit einer Verbindung aus Lernen und Spaß.
-tasks: Leitung des Teams und Sicherstellen, dass die Ziele erreicht werden, dazu ein großer Teil der Recherche und der Tests. Poster und Skizzen in Procreate.
-result: Fly Fish, gebaut in zwei Prototyp-Generationen (blau und schwarz), mit einem Anwendungsszenario und einer Schnittvorlage.
+brief: "Ein Spielzeug für Kinder von 3 bis 10 Jahren: aus nachhaltigen Materialien, für Mädchen und Jungen gleichermaßen und mit Lerneffekt."
+tasks: Teamleitung und Zielsteuerung, dazu ein Großteil der Recherche und der Tests. Poster und Skizzen habe ich in Procreate gezeichnet.
+result: Der Fly Fish in zwei Prototyp-Generationen (blau und schwarz), mit Nutzungsszenario und Schnittmuster.
 captions:
   - "Skizze: So wird der Fly Fish geworfen und gefangen"
   - "Ausstellungsposter"
   - "Ein Fly-Fish-Prototyp"
-  - "Zuschneiden des Stoffs"
-  - "Nähen einer Flosse"
-  - "Beide Hälften des Fischs vor dem Nähen"
-  - "Befüllen des Fischs"
+  - "Der Stoff wird zugeschnitten"
+  - "Eine Flosse wird genäht"
+  - "Die beiden Hälften vor dem Zusammennähen"
+  - "Der Fisch wird gefüllt"
   - "Prototyp mit Seilschwanz"
   - "Schnittmuster für Körper, Flügel und Schwanz"
 videoTitles:
@@ -24,24 +24,24 @@ downloadLabels:
 
 ## Die Aufgabe
 
-Unser Auftraggeber war BS Toys, ein niederländisches Unternehmen, das Spielzeug für Kinder aus nachhaltigen Materialien herstellt. BS Toys bat uns, ein neues Spielzeug für Kinder zu entwerfen. Es sollte aus nachhaltigen Materialien bestehen und geschlechtsneutral sein, passend zur Marke des Kunden. Die Verbindung von Lernen und Spaß war dem Kunden und uns besonders wichtig.
+Unser Auftraggeber war BS Toys, ein niederländischer Hersteller von Kinderspielzeug aus nachhaltigen Materialien. Gesucht war ein neues Spielzeug, das zur Marke passt: nachhaltig hergestellt und für Mädchen wie Jungen gleichermaßen geeignet. Dem Kunden und uns war außerdem wichtig, dass Kinder damit spielerisch etwas lernen.
 
 ## Das Problem
 
-Kinder brauchen Spielzeug, das sie anregt und unterhält. Auf dem Spielplatz wünschen sie sich neues, originelles und lustiges Spielzeug, weil ihnen schnell langweilig wird. Oft wollen sie aktives Spielzeug, mit dem sie sich bewegen und ihre Energie loswerden können. Das fördert auch ihre Motorik. Das Spielzeug sollte sicher und einfach zu benutzen sein, damit es keine ständige Aufsicht durch die Eltern braucht.
+Kinder brauchen Spielzeug, das sie fordert und unterhält. Auf dem Spielplatz wird ihnen schnell langweilig, deshalb suchen sie ständig nach etwas Neuem. Am liebsten wollen sie sich austoben und Energie loswerden, und genau das fördert ganz nebenbei ihre Motorik. Gleichzeitig muss das Spielzeug sicher und so einfach sein, dass Eltern nicht ständig danebenstehen müssen.
 
 ## Anforderungen
 
-- Aus ungiftigen, nachhaltigen Materialien und ohne Elektronik
-- Keine scharfen Kanten und keine Kleinteile, die verschluckt werden können
-- Robust genug für mehr als drei Jahre Spielen
-- Herstellungskosten unter 8 € und ein Verkaufspreis unter 50 €
-- Fördert Bewegung, Kreativität und Fantasie und lässt sich auf mehr als eine Art spielen
+- Ungiftige, nachhaltige Materialien und keine Elektronik
+- Keine scharfen Kanten und keine verschluckbaren Kleinteile
+- Robust genug für mindestens drei Jahre Spielspaß
+- Herstellungskosten unter 8 €, Verkaufspreis unter 50 €
+- Fördert Bewegung, Kreativität und Fantasie und lässt sich auf verschiedene Arten spielen
 
 ## Unsere Vision
 
-Ein neues, originelles und hochwertiges Bewegungsspielzeug für Kinder von 5 bis 10 Jahren. Es soll verändern, wie Kinder beim Spielen draußen lernen, und dabei völlig sicher sein, auch ohne Aufsicht.
+Ein originelles, hochwertiges Spielzeug, das Kinder von 5 bis 10 Jahren in Bewegung bringt. Es soll neu prägen, wie Kinder beim Spielen draußen lernen, und dabei so sicher sein, dass sie es auch ohne Aufsicht nutzen können.
 
 ## Meine Rolle
 
-In diesem Projekt war ich für die Leitung des Teams verantwortlich und habe darauf geachtet, dass alle Ziele erreicht werden. Außerdem habe ich einen großen Teil der Recherche und der Tests des Fly Fish übernommen. Während des Projekts haben wir Poster und Ideenskizzen in Procreate gestaltet.
+Ich habe das Team geleitet und darauf geachtet, dass wir unsere Ziele erreichen. Außerdem habe ich einen Großteil der Recherche und der Tests übernommen. Poster und Ideenskizzen haben wir im gesamten Projekt in Procreate gezeichnet.

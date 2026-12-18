@@ -9,9 +9,9 @@ status: Completed concept
 summary: An interactive educational escape room about hydrogen, built to spark students' interest in the energy transition.
 cover: ./cover.jpg
 coverAlt: "Render of the escape-room trailer with open doors, standing in a desert"
-brief: Develop an engaging, interactive educational escape room for MBO students, and possibly company employees, about hydrogen as a renewable energy source.
-tasks: Managing the team with a teammate, client communication, research, and the floor plan, interior concept and installation plan for electronics and safety.
-result: A completed concept for an escape room in a container, with educational puzzle stations inside.
+brief: Develop an engaging, hands-on educational escape room about hydrogen as a renewable energy source, for MBO (vocational) students and possibly company staff.
+tasks: Co-leading the team, client communication, research, and the floor plan, interior concept and installation plan for the electronics and safety.
+result: A finished concept for an escape room inside a trailer, with educational puzzle stations.
 featured: true
 gallery:
   - image: ./01.jpg
@@ -75,20 +75,20 @@ downloads:
 
 ## The problem
 
-Learning is becoming less and less attractive. Materials and tools are often outdated, and teaching methods don't appeal enough to today's students to make them want to dive into a new topic. Meanwhile, CO₂ emissions keep harming the environment and our future way of life.
+Learning is losing its appeal. Materials and tools are often outdated, and the teaching methods don't speak to today's students enough to make them want to explore a new subject. At the same time, CO₂ emissions keep damaging the environment and threaten the way we'll live in the future.
 
 ## The design challenge
 
-Develop an engaging and interactive educational escape room, mainly for MBO students and possibly company employees, that sparks their interest in the energy transition, with a focus on hydrogen as a renewable energy source.
+Develop an engaging, hands-on educational escape room, mainly for MBO (vocational) students and possibly company staff, that gets them interested in the energy transition, with a focus on hydrogen as a renewable energy source.
 
 ## The solution
 
-The escape room covers five learning goals: the periodic table, molecular structure, pipe installation, the green energy cycle of hydrogen, and electrolysis. To make it mobile, it is built into an enclosed trailer of 7 × 2.5 m, giving 17.5 m² for the room layout. A car with a towing capacity of 2.5 t can pull it, so the room can be set up at different locations.
+The escape room covers five learning goals: the periodic table, molecular structure, pipe installation, the green hydrogen energy cycle, and electrolysis. To make it mobile, it's built into a 7 × 2.5 m enclosed trailer, which leaves 17.5 m² for the room layout. Any car with a 2.5 t towing capacity can pull it, so the room can travel to different locations.
 
 ## Our vision
 
-A world where schools and companies learn about hydrogen in an entertaining way, helping it become one of the pillars of sustainability and renewable energy.
+A world where schools and companies learn about hydrogen in a fun way, helping it become one of the pillars of sustainable, renewable energy.
 
 ## My role
 
-My tasks were to manage the team together with a teammate to keep track of our tasks and goals, manage client communication, do research, and develop a floor plan, an interior concept and an installation plan for electronics and safety.
+I co-led the team with a teammate, keeping track of our tasks and goals, and I handled communication with the client. I also did research and developed the floor plan, the interior concept and the installation plan for the electronics and safety.

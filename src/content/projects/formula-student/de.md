@@ -1,39 +1,39 @@
 ---
 client: Minor an den Living Labs der Haagse Hogeschool
 status: In Arbeit
-summary: Die Entwicklung eines Formula-Student-Rennwagens für die nächste Saison, komplett neu, mit neuem Chassis, neuer Aerodynamik, Radaufhängung und Motorabstimmung.
+summary: "Ein Formula-Student-Rennwagen für die kommende Saison, komplett neu entwickelt: Chassis, Aerodynamik, Fahrwerk und Motorabstimmung."
 coverAlt: "Rendering des Formula-Student-Wagens von hinten, mit Heckflügel und Diffusor"
-brief: Einen Formula-Student-Rennwagen für die nächste Saison entwickeln, komplett von Grund auf.
-tasks: Leitung und Organisation des Teams, Beratung bei technischen Fragen sowie Konstruktion und Design in 3D.
+brief: Einen Formula-Student-Rennwagen für die kommende Saison von Grund auf neu entwickeln.
+tasks: Teamleitung und Organisation, Ansprechpartner für technische Fragen sowie Konstruktion und Design in 3D.
 result: "[Was aus dem Wagen oder deinem Teil geworden ist, sobald er fertig ist]"
 captions:
   - "Jonas mit dem Team am Wagen"
   - "Skizzen zum Chassis"
   - "Skizzen zur Aerodynamik"
   - "Rendering, Frontansicht"
-  - "Rendering, Dreiviertelansicht von vorne"
+  - "Rendering, schräg von vorne"
   - "Rendering, linke Seite"
-  - "Rendering, Draufsicht"
-  - "Rendering, Heckansicht"
+  - "Rendering von oben"
+  - "Rendering von hinten"
   - "Rendering, rechte Seite"
   - "CAD-Modell des Chassis mit Rädern"
   - "CAD-Modell mit Aeropaket, vorne"
   - "CAD-Modell mit Aeropaket, hinten"
   - "CAD-Modell, Unterboden und Diffusor"
-  - "CAD-Modell, Draufsicht"
+  - "CAD-Modell von oben"
 videoTitles:
-  - "Strömungssimulation um den Wagen in SolidWorks"
+  - "Strömungssimulation in SolidWorks"
   - "Animation der Karosseriehalterung"
 ---
 
 ## Das Projekt
 
-Ich absolviere mein Minor an den Living Labs der Haagse Hogeschool. Dort sind wir für die Entwicklung eines Formula-Student-Rennwagens für die nächste Saison verantwortlich.
+Im Rahmen meines Minors an den Living Labs der Haagse Hogeschool in Den Haag entwickeln wir einen Formula-Student-Rennwagen für die kommende Saison.
 
-Der Wagen wird komplett neu entwickelt: neues Chassis, neue Aerodynamik, Radaufhängung und Motorabstimmung.
+Der Wagen entsteht komplett neu: neues Chassis, neue Aerodynamik, neues Fahrwerk und eine neue Motorabstimmung.
 
 ## Meine Rolle
 
-Meine Aufgaben sind die Leitung und Organisation des Teams, die Beratung bei technischen Fragen sowie Konstruktion und Design in 3D.
+Ich leite und organisiere das Team, bin Ansprechpartner für technische Fragen und übernehme Konstruktion und Design in 3D.
 
 [Weitere Bilder des fertigen Wagens folgen.]

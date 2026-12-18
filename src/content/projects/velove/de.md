@@ -1,44 +1,44 @@
 ---
-client: Ein Fahrradladen-Inhaber in den Niederlanden
-summary: Ein Innenarchitektur- und Ladenkonzept, das Fahrradwerkstatt, E-Bike-Store und Café verbindet.
+client: Inhaber eines Fahrradladens in den Niederlanden
+summary: Ein Innenraum- und Ladenkonzept, das Fahrradwerkstatt, E-Bike-Laden und Café unter einem Dach vereint.
 coverAlt: "Rendering der Café-Ecke im Fahrradladen, eingerahmt von den Blättern eines Zimmerbaums"
-brief: Ein Fahrradladen-Inhaber plante ein neues Geschäft, das Fahrradwerkstatt und E-Bike-Store mit einem Café verbindet. Kunden sollen ihr Rad reparieren lassen, sich über E-Bikes informieren und dabei einen Kaffee trinken können.
-tasks: Seine Vorstellungen in ein Innenarchitektur- und Ladenkonzept übersetzen, mit sechs bis sieben Raumkonzepten, der Flächenaufteilung sowie 2D- und 3D-Darstellungen.
+brief: "Der Inhaber eines Fahrradladens plante ein neues Geschäft: Werkstatt, E-Bike-Laden und Café in einem. Kunden sollen ihr Rad reparieren lassen, sich über E-Bikes informieren und dabei einen Kaffee genießen können."
+tasks: "Seine Ideen in ein Innenraum- und Ladenkonzept übersetzen: sechs bis sieben Raumkonzepte, die Flächenaufteilung sowie 2D- und 3D-Darstellungen."
 result: Mehrere ausgearbeitete Konzepte mit Grundriss, Installationsplan und Renderings. Nach meinem Studium habe ich das Projekt an einen Architekten vor Ort übergeben.
 captions:
-  - "Übersicht über Laden und Café von oben"
+  - "Laden und Café von oben"
   - "Der Eingang mit der Fahrradwand und den Café-Tischen"
   - "Der Hauptraum mit Café-Sitzplätzen und Bar"
   - "Werkstatttheke und Kaffeebar"
-  - "Ein Fahrradlift an der Decke"
+  - "Ein Fahrradlift unter der Decke"
   - "Die Ausstellungswand mit einem Baum"
   - "Rendering des Ladens von außen"
-  - "Rendering der Ladenfront auf Straßenhöhe"
+  - "Rendering der Ladenfront aus Straßenperspektive"
   - "Grundriss mit Installationsplan des Ladens"
   - "Grundriss, Konzept 1.2"
   - "Grundriss mit der Flächenaufteilung"
 ---
 
-## Ein Innenarchitektur- und Ladenkonzept für einen E-Bike- und Coffeeshop
+## Ein Ladenkonzept für Fahrräder, E-Bikes und Kaffee
 
-Die Zusammenarbeit an diesem Projekt entstand während meines Aufenthalts in den Niederlanden. Bei einem Besuch in einem Fahrradladen kam ich mit dem Inhaber ins Gespräch, der zu diesem Zeitpunkt die Eröffnung eines weiteren Geschäfts plante.
+Das Projekt entstand, als ich in den Niederlanden lebte. Bei einem Besuch in einem Fahrradladen kam ich mit dem Inhaber ins Gespräch. Er plante gerade die Eröffnung eines zweiten Geschäfts.
 
-Seine Idee war es, ein neues Geschäftskonzept zu entwickeln, das eine Fahrradwerkstatt und einen E-Bike-Store mit einem Café verbindet. Kunden sollten die Möglichkeit haben, ihr Fahrrad reparieren zu lassen, sich über E-Bikes zu informieren und gleichzeitig in einer angenehmen Atmosphäre Kaffee zu trinken.
+Seine Idee: ein neues Ladenkonzept, das Fahrradwerkstatt, E-Bike-Laden und Café verbindet. Kunden sollten ihr Rad reparieren lassen, sich über E-Bikes informieren und dabei in entspannter Atmosphäre einen Kaffee trinken können.
 
-Aus unserem ersten Gespräch entwickelte sich eine Zusammenarbeit, bei der ich die Aufgabe übernahm, seine Vorstellungen in ein konkretes Innenarchitektur- und Ladenkonzept zu übersetzen.
+Aus dem ersten Gespräch wurde eine Zusammenarbeit, in der ich seine Vorstellungen in ein konkretes Innenraum- und Ladenkonzept übersetzt habe.
 
 ## Die Konzepte
 
-Zu Beginn stand die intensive Auseinandersetzung mit seinen Ideen und den funktionalen Anforderungen des geplanten Geschäfts. Darauf aufbauend entwickelte ich verschiedene räumliche und gestalterische Lösungsansätze.
+Zuerst habe ich mich intensiv mit seinen Ideen und den praktischen Anforderungen an den neuen Laden beschäftigt. Darauf aufbauend habe ich verschiedene räumliche und gestalterische Lösungen entwickelt.
 
-Insgesamt entstanden sechs bis sieben unterschiedliche Innenarchitekturkonzepte. Diese umfassten jeweils die räumliche Aufteilung, die Möblierung und die Gestaltung der verschiedenen Geschäftsbereiche. Ein besonderer Schwerpunkt lag dabei auf der sinnvollen Verteilung der verfügbaren Fläche zwischen Fahrradwerkstatt, E-Bike-Ausstellung und Café beziehungsweise Verkaufsbereich.
+Insgesamt sind sechs bis sieben Innenraumkonzepte entstanden, jeweils mit Raumaufteilung, Möblierung und Gestaltung der einzelnen Bereiche. Die zentrale Frage war, wie sich die Fläche sinnvoll zwischen Werkstatt, E-Bike-Ausstellung und Café mit Verkaufsbereich aufteilen lässt.
 
-Gerade die prozentuale Aufteilung und funktionale Nutzung der einzelnen Bereiche war für das Geschäftsmodell entscheidend. Es galt, eine ausgewogene Verbindung zwischen den unterschiedlichen Nutzungen zu schaffen, ohne dass sich die einzelnen Bereiche gegenseitig einschränken.
+Wie viel Platz jeder Bereich bekommt und wie er genutzt wird, war entscheidend für das Geschäftsmodell. Die Kunst bestand darin, alle Nutzungen so auszubalancieren, dass sich die Bereiche nicht gegenseitig im Weg stehen.
 
 ## Meine Rolle
 
-Die verschiedenen Entwürfe wurden dem Auftraggeber präsentiert und gemeinsam weiterentwickelt. Meine Arbeit umfasste dabei die konzeptionelle Entwicklung sowie die zwei- und dreidimensionale Darstellung der unterschiedlichen Gestaltungsmöglichkeiten.
+Ich habe die Entwürfe dem Auftraggeber vorgestellt, und wir haben sie gemeinsam weiterentwickelt. Meine Arbeit umfasste die Konzeptentwicklung und die Darstellung der Varianten in 2D und 3D.
 
-Nach Abschluss meines Studienaufenthalts in den Niederlanden übergab ich das Projekt an einen jungen Architekten vor Ort, der die weitere Planung und Umsetzung begleitete.
+Als mein Studium in den Niederlanden zu Ende ging, habe ich das Projekt an einen jungen Architekten vor Ort übergeben, der Planung und Umsetzung weitergeführt hat.
 
-Das Projekt zeigt insbesondere meine Fähigkeit, aus einer unternehmerischen Idee ein funktionales und gestalterisch durchdachtes Raumkonzept zu entwickeln und dabei sowohl die räumlichen als auch die wirtschaftlichen Anforderungen eines Geschäftsmodells zu berücksichtigen.
+Das Projekt zeigt, wie ich aus einer Geschäftsidee einen funktionalen, durchdachten Raum entwickle, der sowohl räumlich als auch wirtschaftlich zum Geschäftsmodell passt.

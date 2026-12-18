@@ -6,8 +6,8 @@ year: "2025"
 summary: "A renovation and conversion concept that gets the most out of an existing house on a 1,000 m² hillside plot."
 cover: ./cover.jpg
 coverAlt: "Render of a white modern house on a slope, with a garage in the base and a terrace"
-brief: "My family bought an existing house on a hillside plot of about 1,000 m². The goal is to develop the building as far as possible without giving up its existing foundation walls."
-tasks: "Developing the architectural and spatial concept, working out options for extending the house, and dealing with the planning rules."
+brief: "My family bought an existing house on a hillside plot of about 1,000 m². The goal is to develop the building as far as possible while keeping its original foundation walls."
+tasks: "Developing the architectural and spatial concept, working out ways to extend the house, and navigating the planning regulations."
 result: "The project is in its fifth concept phase. A change to the local development plan has opened up much bigger design possibilities."
 gallery:
   - image: ./15.jpg
@@ -43,11 +43,11 @@ gallery:
   - image: ./11.jpg
     alt: "Building application: elevations"
   - image: ./12.jpg
-    alt: "Building application: floor plans, part 1"
+    alt: "Building application: floor plans (1)"
   - image: ./13.jpg
     alt: "Building application: floor plans with furniture"
   - image: ./14.jpg
-    alt: "Building application: floor plans, part 2"
+    alt: "Building application: floor plans (2)"
 videos:
   - file: summer-house-walkthrough.mp4
     title: "Walk-through of the 3D model"
@@ -56,18 +56,18 @@ videos:
 
 ## A renovation and conversion concept for an existing house
 
-The summer house is a current family project. We bought an existing house on a hillside plot of around 1,000 square metres. The goal is to develop the building as far as possible and use the full potential of the plot, without giving up the existing foundation walls.
+The summer house is a current family project. We bought an existing house on a hillside plot of around 1,000 square metres. The goal is to develop the building as far as possible and use the full potential of the plot, while keeping the original foundation walls.
 
 ## My role
 
-My job is to develop the architectural and spatial concept and to work out different ways of developing the existing building. The central question is how to make good use of the structure that is already there and extend it with targeted building work.
+My job is to develop the architectural and spatial concept and to work out different ways of developing the existing building. The central question is how to make the most of the existing structure and extend it with targeted building work.
 
 ## Planning rules
 
-The project is now in its fifth concept phase. Along the way we had to deal with several planning law challenges. In particular, the existing local development plan at first severely limited what we could design.
+The project is now in its fifth concept phase. Along the way we've had to overcome several planning hurdles. Above all, the local development plan initially placed tight limits on what we could design.
 
-By working through the planning rules in depth and developing different solutions, we eventually achieved a change to the development plan. It came as part of a larger change for the surrounding area that also takes our plot into account, and it laid the groundwork for the further planning. This now opens up much bigger design and building possibilities for the original idea.
+By studying the regulations in depth and developing alternative solutions, we eventually secured a change to the development plan. It came as part of a wider revision for the surrounding area that also takes our plot into account, and it laid the groundwork for the next stages of planning. It now gives us far more freedom to design and build what we originally had in mind.
 
 ## What happens next
 
-My focus is still on the concept, improving the floor plans and working out the future building work. What makes this project special is getting the most out of an existing building, and using what is already there as the basis for the new architecture.
+My focus remains on the concept, refining the floor plans and planning the building work ahead. What makes this project special is getting the most out of an existing building and using what's already there as the foundation for the new architecture.
