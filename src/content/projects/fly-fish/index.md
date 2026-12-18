@@ -11,8 +11,8 @@ cover: ./cover.jpg
 coverFit: contain
 coverAlt: "Drawing of a stick figure holding the Fly Fish by its rope tail, with the Fly Fish logo"
 brief: Design a toy for children aged 3 to 10, made from sustainable materials, gender inclusive, and combining education with fun.
-tasks: Managing the team and keeping the goals on track, plus a big part of the research and testing. Posters and sketches made in Procreate.
-result: Fly Fish, built in two prototype generations (blue and black), with a use case and a sewing template.
+tasks: Leading the team and keeping our goals on track, and doing much of the research and testing. Posters and sketches drawn in Procreate.
+result: Fly Fish, built in two rounds of prototypes (blue and black), with a use case and a sewing pattern.
 gallery:
   - image: ./01.jpg
     alt: "Sketch of how the Fly Fish is thrown and caught"
@@ -43,24 +43,24 @@ downloads:
 
 ## The brief
 
-Our client was BS Toys, a Dutch company that makes toys for children from sustainable materials. BS Toys asked us to design a new toy for children. It had to be made from sustainable materials and be gender inclusive, to fit the client's brand. Combining education and fun was important to the client and to us.
+Our client was BS Toys, a Dutch company that makes children's toys from sustainable materials. They asked us to design a new toy that was made from sustainable materials and gender inclusive, in line with their brand. Both the client and our team wanted it to combine learning with fun.
 
 ## The problem
 
-Children need toys that stimulate and entertain them. At the playground they want new, original and fun toys, because they get bored easily. They often want active toys that let them move and use up their energy, which also helps them develop their motor skills. The toy had to be safe and easy to use, so that it doesn't need constant supervision by parents.
+Children need toys that challenge and entertain them. At the playground they get bored quickly, so they're always looking for something new, original and fun. Above all they want active toys that let them run around and burn off energy, which also helps develop their motor skills. The toy had to be safe and simple enough to play with without a parent watching all the time.
 
 ## Requirements
 
-- Made from non-toxic, sustainable materials and free of electronics
+- Made from non-toxic, sustainable materials, with no electronics
 - No sharp edges and no small parts that could be swallowed
-- Strong enough to last more than three years of play
+- Durable enough for more than three years of play
 - Production cost under €8 and a retail price under €50
 - Encourages movement, creativity and imagination, and can be played in more than one way
 
 ## Our vision
 
-A new, original, high-quality active toy for children aged 5 to 10 that gets them moving. It should change the way children learn while playing outside, while being completely safe to use without supervision.
+An original, high-quality active toy that gets children aged 5 to 10 moving. It should change the way they learn while playing outside, and be completely safe to use without supervision.
 
 ## My role
 
-During this project I was in charge of managing the team and making sure all the goals were achieved. I also played a big part in the research and the testing of the Fly Fish. Throughout the project we used Procreate to design posters and sketch ideas.
+I led the team and made sure we hit all our goals. I also did much of the research and the testing of the Fly Fish. Throughout the project we used Procreate to design posters and sketch ideas.

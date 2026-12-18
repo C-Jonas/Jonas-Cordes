@@ -1,10 +1,10 @@
 ---
 title: Neubaukonzept
-summary: Eine individuelle Architektur- und Grundrisskonzeption für ein neues Doppelhaus hinter einem bestehenden Wohnhaus.
+summary: Ein individuelles Architektur- und Grundrisskonzept für ein neues Doppelhaus im Garten hinter einem bestehenden Wohnhaus.
 coverAlt: "Rendering eines zweistöckigen Hauses mit dunkler Holzfassade und großem Eckfenster"
-brief: Die Eigentümer wollten den großzügigen rückwärtigen Teil ihres Grundstücks für ein zusätzliches Doppelhaus nutzen. Nachdem die Zusammenarbeit mit einem Architekten nicht zum gewünschten Ergebnis geführt hatte, wurde ich mit dem Projekt beauftragt.
-tasks: Entwicklung verschiedener architektonischer Konzepte, Grundrissvarianten und der äußeren Gestaltung, dargestellt in 2D-Plänen und 3D-Ansichten, im engen Austausch mit den Bauherren.
-result: Eine Reihe individuell entwickelter Planungsansätze, die die räumlichen Anforderungen und die gestalterischen Vorstellungen der Bauherren berücksichtigen.
+brief: Die Eigentümer wollten ihren großen Garten hinter dem Haus für ein zusätzliches Doppelhaus nutzen. Mit einem Architekten waren sie nicht weitergekommen, also haben sie mich mit dem Projekt beauftragt.
+tasks: Architekturkonzepte, Grundrissvarianten und die Fassadengestaltung entwickeln, als 2D-Pläne und 3D-Ansichten, im engen Austausch mit den Bauherren.
+result: Mehrere maßgeschneiderte Entwürfe, die zum Raumbedarf und zu den gestalterischen Wünschen der Bauherren passen.
 captions:
   - "Der hintere Teil des Grundstücks, auf dem das neue Haus entstehen soll"
   - "Das Bestandshaus und die Zufahrt zum hinteren Grundstücksteil"
@@ -20,29 +20,29 @@ captions:
   - "Variante mit Ziegeldach"
   - "Giebelseite mit der Zufahrt"
   - "Gartenseite mit dem Dachfenster"
-  - "Das Haus von der Heckenseite"
+  - "Das Haus von der Heckenseite aus"
   - "Ansichten, aktueller Stand"
   - "Ansichten mit dem ursprünglichen Fassadenmaterial"
 ---
 
-## Individuelle Architektur- und Grundrisskonzeption für ein Doppelhaus
+## Ein Doppelhaus nach Maß
 
-Bei diesem Projekt ging es um die Entwicklung eines individuellen Neubaukonzepts für ein Grundstück, auf dem sich bereits ein bestehendes Wohnhaus befand. Die Eigentümer wollten den großzügigen rückwärtigen Grundstücksbereich nutzen, um dort ein zusätzliches Doppelhaus zu errichten.
+Auf dem Grundstück stand bereits ein Wohnhaus. Die Eigentümer wollten den großen Gartenbereich dahinter nutzen, um dort ein zusätzliches Doppelhaus zu bauen, und brauchten dafür ein individuelles Konzept.
 
-Nachdem die ursprüngliche Zusammenarbeit mit einem Architekten nicht zu den gewünschten Ergebnissen geführt hatte, wurde ich mit der Weiterentwicklung des Vorhabens beauftragt. Als Grundlage dienten bereits vorhandene erste Planungsunterlagen, die ich aufgriff und anhand der Vorstellungen und Anforderungen der Bauherren weiterentwickelte.
+Mit einem Architekten waren sie nicht zum gewünschten Ergebnis gekommen, deshalb haben sie mich beauftragt, das Vorhaben weiterzuführen. Ausgangspunkt waren erste Pläne, die es bereits gab. Diese habe ich aufgegriffen und nach den Vorstellungen der Bauherren weiterentwickelt.
 
 ## Meine Rolle
 
-Meine Aufgabe bestand darin, unterschiedliche architektonische Konzepte zu erarbeiten. Dabei lag der Schwerpunkt sowohl auf der räumlichen Organisation und den Grundrissen als auch auf der äußeren Gestaltung des Gebäudes.
+Ich habe verschiedene Architekturkonzepte erarbeitet. Dabei ging es sowohl um Raumaufteilung und Grundrisse als auch um das äußere Erscheinungsbild des Hauses.
 
-Ich entwickelte verschiedene Varianten der Raumaufteilung und visualisierte die Entwürfe sowohl in zweidimensionalen Planzeichnungen als auch in dreidimensionalen Darstellungen. Dadurch konnten die Bauherren die unterschiedlichen Gestaltungsmöglichkeiten besser nachvollziehen und miteinander vergleichen.
+Für jede Variante habe ich 2D-Pläne und 3D-Ansichten erstellt. So konnten die Bauherren die Möglichkeiten besser nachvollziehen und miteinander vergleichen.
 
 ## Zusammenarbeit mit den Bauherren
 
-Ein wesentlicher Bestandteil meiner Arbeit war der intensive Austausch mit den Bauherren. In mehreren persönlichen Treffen und gemeinsamen Brainstorming-Sessions wurden Wünsche, Vorstellungen und funktionale Anforderungen besprochen und schrittweise in die Planung integriert.
+Ein großer Teil der Arbeit war der enge Austausch mit den Bauherren. In mehreren Treffen und gemeinsamen Brainstormings haben wir über Wünsche, Ideen und praktische Anforderungen gesprochen, die ich nach und nach in die Planung eingearbeitet habe.
 
-Dabei verfolgte ich bewusst einen nutzerorientierten Ansatz. Statt eine eigene architektonische Vorstellung vorzugeben, lag mein Fokus darauf, den Bauherren zuzuhören und gemeinsam mit ihnen Lösungen zu entwickeln, die ihren tatsächlichen Bedürfnissen entsprechen.
+Mein Ansatz war dabei bewusst nutzerorientiert. Statt meine eigene Vorstellung durchzusetzen, habe ich zugehört und gemeinsam mit den Bauherren Lösungen entwickelt, die zu ihrem Alltag passen.
 
 ## Das Ergebnis
 
-Das Ergebnis dieser Zusammenarbeit war eine Reihe individuell entwickelter Planungsansätze, die sowohl die räumlichen Anforderungen als auch die gestalterischen Vorstellungen der Bauherren berücksichtigten. Meine Tätigkeit konzentrierte sich auf die konzeptionelle Architekturplanung, die Grundrissentwicklung, die zweidimensionale Planung und die dreidimensionale Visualisierung.
+Entstanden sind mehrere maßgeschneiderte Entwürfe, die den Raumbedarf und die gestalterischen Wünsche der Bauherren berücksichtigen. Mein Beitrag umfasste das Architekturkonzept, die Grundrisse, die 2D-Pläne und die 3D-Visualisierung.

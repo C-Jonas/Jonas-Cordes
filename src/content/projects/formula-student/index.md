@@ -5,12 +5,12 @@ order: 2
 year: "2024–2025"
 client: Minor at the Living Labs, The Hague University of Applied Sciences
 status: In progress
-summary: Developing a Formula Student race car from scratch for the next season, with a new chassis, aerodynamics, suspension and engine setup.
+summary: Developing a Formula Student race car from scratch for the coming season, with a new chassis, aerodynamics, suspension and engine setup.
 cover: ./cover.jpg
 coverFit: contain
 coverAlt: "Render of the Formula Student car from the back, with its rear wing and diffuser"
-brief: Develop a Formula Student race car for the next season, fully from scratch.
-tasks: Leading and managing the team, consulting on technical questions, and building and designing in 3D.
+brief: Develop a Formula Student race car for the coming season, entirely from scratch.
+tasks: Leading and organising the team, advising on technical questions, and 3D design and modelling.
 result: "[What the car or your part became, once finished]"
 gallery:
   - image: ./01.jpg
@@ -22,13 +22,13 @@ gallery:
   - image: ./04.jpg
     alt: "Render, front view"
   - image: ./05.jpg
-    alt: "Render, front three-quarter view"
+    alt: "Render, three-quarter front view"
   - image: ./06.jpg
     alt: "Render, left side"
   - image: ./07.jpg
     alt: "Render, top view"
   - image: ./08.jpg
-    alt: "Render, back view"
+    alt: "Render, rear view"
   - image: ./09.jpg
     alt: "Render, right side"
   - image: ./10.jpg
@@ -52,12 +52,12 @@ videos:
 
 ## The project
 
-I am doing my Minor at the Living Labs of The Hague University of Applied Sciences, where we are in charge of developing a Formula Student race car for the next season.
+For my minor at the Living Labs of The Hague University of Applied Sciences, our team is developing a Formula Student race car for the coming season.
 
-The car is fully developed from scratch: a new chassis, aerodynamics, suspension and engine setup.
+We're building the car from scratch: a new chassis, new aerodynamics, new suspension and a new engine setup.
 
 ## My role
 
-My tasks are leading and managing the team, plus consulting on technical questions and building and designing in 3D.
+I lead and organise the team, advise on technical questions, and do 3D design and modelling.
 
 [More pictures of the finished car are still to come.]

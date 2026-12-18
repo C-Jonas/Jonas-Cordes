@@ -17,7 +17,7 @@ gallery:
   - image: ./03.jpg
     alt: "Swapping the intercooler"
   - image: ./04.jpg
-    alt: "Fixing the fuel pump and fuel filter"
+    alt: "Replacing the fuel pump and filter"
   - image: ./05.jpg
     alt: "On the jack in the yard"
   - image: ./06.jpg
@@ -48,4 +48,4 @@ No two jobs are the same. I track down faults, replace worn parts, fix crash dam
 
 ## Technical understanding
 
-Working this way has given me an outstanding technical understanding of cars, from mechanics and electrics to bodywork. When something goes wrong, I want to know why, and I don't stop until it is fixed properly. The same hands-on curiosity and problem solving drive my work as an engineer.
+Working this way has given me an outstanding technical understanding of cars, from mechanics and electrics to bodywork. When something goes wrong, I want to know why, and I don't stop until it's fixed properly. The same hands-on curiosity and problem solving drive my work as an engineer.

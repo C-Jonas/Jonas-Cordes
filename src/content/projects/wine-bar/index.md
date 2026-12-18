@@ -3,12 +3,12 @@ title: Vinum Cordes wine bar
 category: personal
 order: 3
 year: "2022"
-summary: "A complete renovation that turned a former hairdresser and fishing shop into my mother's wine shop, from the interior concept to the building work."
+summary: "A complete renovation that turned a former hairdresser's and fishing tackle shop into my mother's wine shop, from the interior concept to the building work."
 cover: ./cover.jpg
 coverFit: contain
 coverAlt: "Newspaper article about the opening of Vinum Cordes, with the owner in front of the wine shelves"
-brief: "At the start of the pandemic we bought a former commercial building full of small, separate rooms. The goal was to make my mother's dream of her own wine shop come true."
-tasks: "The interior concept, the layout and the architectural drawings, the electrical plan, and much of the building work myself: demolition, foundations, columns, drains and the terrace."
+brief: "At the start of the pandemic we bought a former commercial building, divided into lots of small, separate rooms. The goal: make my mother's dream of her own wine shop come true."
+tasks: "The interior concept, layout and architectural drawings, the electrical plan, and much of the building work myself: demolition, foundations, columns, drainage and the terrace."
 result: "Vinum Cordes, my mother's wine shop on the ground floor, with two holiday flats on the floors above."
 featured: true
 gallery:
@@ -37,7 +37,7 @@ gallery:
   - image: ./12.jpg
     alt: "Renovating the facade"
   - image: ./13.jpg
-    alt: "Steel beams as structural support"
+    alt: "Steel beams supporting the structure"
   - image: ./14.jpg
     alt: "Laying the new drainage pipes"
   - image: ./15.jpg
@@ -45,7 +45,7 @@ gallery:
   - image: ./16.jpg
     alt: "Laying the terrace boards"
   - image: ./17.jpg
-    alt: "The decking going down"
+    alt: "Fitting the last decking boards"
   - image: ./18.jpg
     alt: "The bar with seating"
   - image: ./19.jpg
@@ -60,30 +60,30 @@ gallery:
 
 ## Renovation, interior design and building work
 
-At the start of the coronavirus pandemic we bought an existing building that had been used for business. Over the years it had been a hairdresser's and a fishing shop, among other things. It was made up of many small, separate rooms that didn't suit what we had in mind.
+At the start of the coronavirus pandemic we bought a building that had always been used commercially. Over the years it had housed a hairdresser's and a fishing tackle shop, among other things. It was divided into lots of small, separate rooms that didn't suit what we had in mind.
 
-The goal was to make my mother's dream of her own wine shop come true. The building was renovated completely and rethought from scratch. The work began with taking up old floors and removing old fittings, and step by step it grew into a much bigger redesign of the whole ground floor.
+The goal was to make my mother's dream of her own wine shop come true. We renovated the building completely and rethought it from scratch. What began with pulling up old floors and stripping out old fittings gradually grew into a redesign of the entire ground floor.
 
 ## Concept and plans
 
-I developed the new interior concept, planned the layout and drew the architectural plans. The small rooms were to make way for an open, generous space. To do that, several existing walls had to come out, and structural measures had to be planned: preparing new foundations and setting new columns to keep the floors above stable.
+I developed the new interior concept, planned the layout and drew the architectural plans. The small rooms were to make way for one open, generous space. That meant taking out several walls and planning the structural work to match: preparing new foundations and putting in new columns to support the floors above.
 
 ## Building it ourselves
 
-Besides the design and planning, I did a lot of the hands-on work. We did much of it ourselves, from demolition and removing the rubble to pouring the foundations, setting the columns and many interior jobs.
+As well as the design and planning, I did a lot of the hands-on work. We did much of it ourselves, from demolition and clearing the rubble to pouring the foundations, putting in the columns and many interior jobs.
 
-Most of the building services were renewed too, including preparing and laying new drainage pipes and planning the electrics. Based on my electrical plan, I drew a wiring diagram showing the sockets, circuits and lighting. We did the wiring and the preparation ourselves. Specialist firms made the final connections, installed the main fuse box and did the official inspection.
+We also renewed most of the building services, including laying new drainage pipes and planning the electrics. Based on my electrical plan, I drew a wiring diagram showing the sockets, circuits and lighting. We did the wiring and the preparation ourselves. Specialist firms made the final connections, installed the main fuse box and did the official inspection.
 
 ## The interior
 
-Next came rebuilding and designing the interior: drywall, new doors, and furniture and joinery work. We designed the interior together with friends. Besides painting and custom wall designs, we worked with a carpenter on made-to-measure furniture and cabinets. The wine shop also got a new visual identity, with a logo designed with the help of a marketing specialist.
+Next came the fit-out: drywall, new doors, furniture and joinery. We designed the interior together with friends. Alongside the painting and custom wall designs, we worked with a carpenter on made-to-measure furniture and cabinets. The wine shop also got a new visual identity, with a logo created with help from a marketing specialist.
 
 ## The terrace
 
-We also changed the outside of the building. An important part was planning and building a new terrace in front of it. I developed several design concepts, drew the plans and agreed the materials with the carpenter. We then built, anchored and installed the terrace ourselves.
+We also gave the outside of the building a new look. A key part of that was planning and building a new terrace out front. I developed several design concepts, drew up the plans and chose the materials with the carpenter. We then built, anchored and installed the terrace ourselves.
 
-On the floors above, the work was mostly limited to renewing some electrics for the existing holiday flats.
+Upstairs, the work was mostly limited to updating some of the electrics in the existing holiday flats.
 
 ## The result
 
-Today the ground floor is home to the Vinum Cordes wine shop, and the two floors above are holiday flats. The project combined a completely new concept for a shop interior with a lot of planning, technical and hands-on work of our own. Above all, it brought together my own planning, building it myself and coordinating with different specialist firms.
+Today the ground floor is home to the Vinum Cordes wine shop, and the two floors above are holiday flats. The project combined a completely new concept for a shop interior with a great deal of our own planning, technical and hands-on work. Above all, it brought together designing it, building it myself and coordinating the specialist firms.

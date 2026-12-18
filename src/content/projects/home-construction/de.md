@@ -1,45 +1,45 @@
 ---
 title: Ferienwohnung
-summary: Renovierung, Umgestaltung und Erweiterung eines Bestandsgebäudes zu einer modernen Ferienwohnung mit neuer Loggia auf dem Dach.
+summary: Ein Bestandsgebäude, renoviert, umgestaltet und zur modernen Ferienwohnung erweitert, mit neuer Loggia im Dach.
 coverAlt: Ein schmales rotes Stadthaus mit neuer Gaube an einer Straße mit Kopfsteinpflaster
-brief: Wir haben ein bestehendes Wohngebäude erworben. Statt einer Kernsanierung ging es darum, die vorhandene Gebäudestruktur weiterzuentwickeln, gestalterisch aufzuwerten und neuen Raum zu schaffen.
-tasks: Planung und Umsetzung der Baumaßnahmen, darunter neues Erd- und Dachgeschoss, Badsanierung, neue Elektrik, neue Küche, eine Loggia im Dach und ein zweites Badezimmer.
+brief: Wir haben ein bestehendes Wohnhaus gekauft. Statt es komplett zu entkernen, wollten wir die vorhandene Substanz weiterentwickeln, gestalterisch aufwerten und neuen Raum schaffen.
+tasks: "Planung und Umsetzung der Bauarbeiten: Erd- und Dachgeschoss neu gestaltet, Bad saniert, Elektrik erneuert, neue Küche, eine Loggia im Dach und ein zweites Bad."
 result: Eine modernisierte Ferienwohnung mit Schlafzimmer, offenem Wohn- und Essbereich, zwei Badezimmern und einer Dachterrasse mit Loggia.
 captions:
   - "Das Dachgeschoss vor der Renovierung"
-  - "Planung des Bads im Dachgeschoss vor Ort"
+  - "Das Bad im Dachgeschoss wird vor Ort geplant"
   - "Bad im Dachgeschoss im Rohbau"
-  - "Bau der Loggia"
+  - "Die Loggia entsteht"
   - "Das Dachgeschoss nach dem Verputzen"
-  - "Aufbau der Küche"
-  - "Pflastern des Innenhofs"
-  - "Antragszeichnung: Dachgeschoss, Schnitt und Ansichten"
-  - "Antragszeichnung: Ober- und Erdgeschoss, Seitenansicht"
+  - "Die Küche wird aufgebaut"
+  - "Der Innenhof wird gepflastert"
+  - "Bauantrag: Dachgeschoss, Schnitt und Ansichten"
+  - "Bauantrag: Ober- und Erdgeschoss, Seitenansicht"
   - "Grundriss Erdgeschoss"
   - "Grundriss 1. Obergeschoss"
   - "Grundriss Dachgeschoss"
 ---
 
-## Renovierung, Umgestaltung und Erweiterung eines Bestandsgebäudes
+## Renovieren, umgestalten, erweitern
 
-Bei diesem Projekt wurde ein bestehendes Wohngebäude erworben und umfassend renoviert sowie in seiner Nutzung und Raumaufteilung weiterentwickelt. Im Gegensatz zu einer vollständigen Kernsanierung lag der Schwerpunkt darauf, die vorhandene Gebäudestruktur sinnvoll weiterzuentwickeln, gestalterisch aufzuwerten und gleichzeitig neue räumliche Möglichkeiten zu schaffen.
+Für dieses Projekt haben wir ein bestehendes Wohnhaus gekauft, von Grund auf renoviert und die Nutzung und Raumaufteilung neu gedacht. Statt das Haus komplett zu entkernen, wollten wir die vorhandene Substanz sinnvoll weiterentwickeln, gestalterisch aufwerten und gleichzeitig neuen Raum schaffen.
 
 ## Meine Aufgaben
 
-Meine Aufgaben umfassten die Planung und Umsetzung verschiedener baulicher Maßnahmen. Dazu gehörten die Neugestaltung des Erdgeschosses und des Dachgeschosses, die vollständige Sanierung eines Badezimmers sowie die Erneuerung der Elektroinstallationen. Im ersten Obergeschoss wurde das bereits vorhandene offene Wohn- und Küchenkonzept weitgehend beibehalten und durch eine vollständig neue Küche ergänzt. Auch bestehende Bauelemente, wie beispielsweise die Treppe, wurden aufgearbeitet, geschliffen und neu gestrichen.
+Ich habe verschiedene Bauarbeiten geplant und umgesetzt. Erd- und Dachgeschoss wurden neu gestaltet, ein Bad komplett saniert und die Elektrik erneuert. Im ersten Obergeschoss haben wir den offenen Wohn- und Küchenbereich weitgehend beibehalten und nur eine ganz neue Küche eingebaut. Vorhandenes wie die Treppe haben wir aufgearbeitet, abgeschliffen und neu gestrichen.
 
 ## Die Loggia
 
-Ein besonderer Schwerpunkt des Projekts war die Erweiterung des Dachgeschosses durch den Einbau einer neuen Loggia. Hierfür wurde die bestehende Dachfläche geöffnet und eine neue Rohbaukonstruktion geschaffen. Dabei mussten insbesondere die statischen Anforderungen berücksichtigt werden, da das darunterliegende Geschoss bereits über ein offenes Raumkonzept verfügte. Die Arbeiten wurden entsprechend vorbereitet und mit Blick auf die Witterungsbedingungen sorgfältig geplant. Die Dachabdichtung wurde im Vorfeld durch den Dachdecker sichergestellt, um das Risiko von Wasserschäden während der Öffnung zu minimieren.
+Herzstück des Projekts war die neue Loggia im Dachgeschoss. Dafür haben wir das Dach geöffnet und einen neuen Rohbau errichtet. Besonders die Statik verlangte Aufmerksamkeit, denn das Geschoss darunter war bereits offen gestaltet. Wir haben die Arbeiten gut vorbereitet und nach dem Wetter geplant. Der Dachdecker hat das Dach vorab abgedichtet, damit es während der Öffnung möglichst keine Wasserschäden gibt.
 
-## Ein zweites Badezimmer
+## Ein zweites Bad
 
-Eine weitere Herausforderung stellte die Integration eines zusätzlichen Badezimmers im Dachgeschoss dar. Insbesondere die Leitungsführung in die darunterliegenden Geschosse erforderte mehrere Lösungsansätze, bis eine technisch und räumlich passende Lösung gefunden werden konnte. Hier war ich maßgeblich an der Entwicklung und Entscheidungsfindung beteiligt.
+Eine weitere Herausforderung war das zusätzliche Bad im Dachgeschoss. Vor allem die Leitungen durch die darunterliegenden Etagen zu führen, hat mehrere Anläufe gebraucht, bis wir eine Lösung hatten, die technisch und räumlich passt. Bei der Suche nach dieser Lösung und der Entscheidung habe ich eine zentrale Rolle gespielt.
 
 ## Außenbereich
 
-Neben den Arbeiten im Innenbereich wurde auch der Außenbereich weiterentwickelt. Der Innenhof wurde neu gestaltet und durch zusätzliche Ausstattungsmerkmale ergänzt. Mittlerweile verfügt die Ferienwohnung unter anderem über eine Fasssauna.
+Auch draußen hat sich einiges getan: Der Innenhof wurde neu gestaltet und aufgewertet. Inzwischen gehört zur Ferienwohnung sogar eine eigene Fasssauna.
 
 ## Das Ergebnis
 
-Das Ergebnis ist eine modernisierte Ferienimmobilie mit Schlafzimmer, offenem Wohn- und Essbereich, zwei Badezimmern und einer Dachterrasse mit integrierter Loggia. Das Projekt verbindet die Weiterentwicklung eines bestehenden Gebäudes mit gezielten baulichen Erweiterungen und einer funktionalen Neugestaltung der Wohnbereiche.
+Eine modernisierte Ferienwohnung mit Schlafzimmer, offenem Wohn- und Essbereich, zwei Bädern und einer Dachterrasse mit Loggia. Das Projekt zeigt, wie man ein bestehendes Gebäude weiterentwickelt: mit gezielten Erweiterungen und einem Grundriss, der besser funktioniert.

@@ -1,19 +1,19 @@
 ---
 title: Holografisches Aquarium
 client: Abschlussprojekt für das Aquarium de Paris
-summary: Ein holografisches Aquarium-Exponat, mit dem Kinder von 6 bis 14 Jahren Meeresnacktschnecken und andere kleine Meereslebewesen aus nächster Nähe entdecken.
+summary: Ein holografisches Aquarium, in dem Kinder von 6 bis 14 Jahren Meeresnacktschnecken und andere kleine Meeresbewohner ganz aus der Nähe entdecken.
 coverAlt: "Eine Meeresnacktschnecke auf einem bemoosten Stein im dunklen holografischen Display, mit einem leuchtenden Feder-Hologramm"
-brief: Aquarien fällt es schwer, kleine Lebewesen für junge Besucher spannend zu zeigen. Ziel war ein Exponat, das Interaktion und Lernen verbessert.
+brief: Kleine Meeresbewohner gehen in Aquarien oft unter, gerade bei jungen Besuchern. Gesucht war ein Exponat, das zum Mitmachen einlädt und Wissen vermittelt.
 tasks: "[Deine Aufgaben, z. B. Recherche, Konzept, 3D-Design, Bauanleitung und Visualisierung]"
-result: Ein holografisches Display als Teil einer größeren Ausstellung im Aquarium de Paris, mit einer Bauanleitung zum Selberbauen.
+result: Ein holografisches Display als Teil einer größeren Ausstellung im Aquarium de Paris, mit Schritt-für-Schritt-Bauanleitung zum Nachbauen.
 captions:
-  - "Seitlicher Schnitt"
-  - "Teilebestellung"
-  - "Explosionszeichnung 3"
-  - "Explosionszeichnung 1"
-  - "Konzeptskizze, Besuchergeschichte"
-  - "Konzeptskizze, Exponat"
-  - "Technische Zeichnung der Mainboard-Platte"
+  - "Seitenansicht im Schnitt"
+  - "Stückliste"
+  - "Explosionszeichnung von hinten"
+  - "Explosionszeichnung von vorne"
+  - "Konzeptskizze zum Besuchererlebnis"
+  - "Konzeptskizze zum Exponat"
+  - "Technische Zeichnung der Platine-Halterung"
   - "Technische Zeichnung der Aluminiumabdeckung"
   - "Technische Zeichnung des Aluminiumprofils"
 videoTitles:
@@ -24,18 +24,18 @@ downloadLabels:
 
 ## Die Herausforderung
 
-Aquarien sind wichtige Lernorte. Klassische Ausstellungen schaffen es aber oft nicht, kleinere Lebewesen für junge Besucher spannend und im Detail zu zeigen. Mein Ziel war es deshalb, die Interaktion der Besucher und das Lernen zu verbessern.
+Aquarien sind wichtige Lernorte. Kleine Meeresbewohner kommen in klassischen Ausstellungen aber oft zu kurz, gerade bei Kindern und Jugendlichen. Mein Ziel war es, den Besuch interaktiver und lehrreicher zu machen.
 
 ## Die Idee
 
-In diesem Projekt habe ich ein innovatives holografisches Aquarium-Display entwickelt, mit dem Kinder von 6 bis 14 Jahren die Details von Meeresnacktschnecken und anderem Meeresleben interaktiv und eindrucksvoll entdecken können. Durch die Holografie verbindet das Exponat Unterhaltung und Bildung und macht marine Ökosysteme zugänglicher und spannender.
+Ich habe ein holografisches Aquarium entwickelt, in dem Kinder von 6 bis 14 Jahren Meeresnacktschnecken und andere Meeresbewohner bis ins Detail entdecken können, interaktiv und zum Eintauchen. Die Hologramme verbinden Spaß mit Wissen und machen die Unterwasserwelt greifbarer und spannender.
 
-Mein Projekt war ein Teil einer größeren Ausstellung, die im Aquarium de Paris aufgebaut werden sollte.
+Das Display war Teil einer größeren Ausstellung, die im Aquarium de Paris geplant war.
 
 ## Der Bau
 
-Damit der Aufbau zum Selbermachen einfach ist und Spaß macht, habe ich eine Bauanleitung mit allen nötigen Schritten erstellt.
+Damit sich das Display einfach und mit Freude nachbauen lässt, habe ich eine Bauanleitung geschrieben, die jeden Schritt erklärt.
 
-## Ergebnis
+## Das Ergebnis
 
-Standbilder aus einem Video zeigen den angestrebten Effekt, so wie er im Aquarium de Paris zusammen mit dem Rest der Ausstellung und ihrer Umgebung aussehen würde.
+Standbilder aus einem Video zeigen, wie der Effekt im Aquarium de Paris wirken würde, zusammen mit der restlichen Ausstellung und ihrer Umgebung.
