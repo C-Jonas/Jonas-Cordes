@@ -1,14 +1,14 @@
 {
-  "intro": "Industrial Design Engineering an der Haagse Hogeschool in Den Haag. Ich bin überzeugt, dass die besten Designs aus dem harmonischen Zusammenspiel von Funktion und Form entstehen.",
-  "about": "Geboren in Deutschland, habe ich in Frankreich gelebt und in den Niederlanden studiert. Dadurch bin ich sehr offen für neue Ideen. Mein Ziel ist es, Designs zu schaffen, die sowohl praktisch als auch ästhetisch überzeugen. Neben dem Studium findet man mich oft beim Mannschaftssport oder bei eigenen Projekten. Ob Häuser renovieren oder Oldtimer restaurieren: Ich liebe es, kreativ zu werden und unerwartete Herausforderungen zu lösen.",
+  "intro": "Industrial Design Engineer mit Praxisblick. Ich bringe Ideen von der ersten Skizze bis zum fertigen, funktionierenden Ergebnis, vom Produktdesign über Architektur und Innenräume bis zu großen Infrastrukturprojekten.",
+  "about": "Geboren in Deutschland, habe ich in Frankreich gelebt und meinen Abschluss in Industrial Design Engineering in den Niederlanden gemacht. Das hat mich gelehrt, offen für neue Ideen und Arbeitsweisen zu bleiben. Ich entwickle Designs, die genauso gut funktionieren, wie sie aussehen, und setze sie am liebsten selbst um: planen, bauen, testen und verbessern. Neben der Arbeit findet man mich beim Mannschaftssport oder mitten in einem eigenen Projekt, ob Häuser renovieren oder Oldtimer restaurieren und umbauen. Ich liebe es, kreativ zu werden und Herausforderungen zu lösen, mit denen niemand gerechnet hat.",
   "currentWork": {
-    "position": "Eisenbahninfrastruktur",
-    "company": "[Firmenname] · 2026",
-    "intro": "Ich setze neue Infrastruktursysteme in und an bestehenden Bahnstrecken in Deutschland um. In dieser Rolle möchte ich vor allem meine Fähigkeiten im Projektmanagement weiterentwickeln.",
+    "position": "Projektingenieur",
+    "company": "DB InfraGO · 2026",
+    "intro": "Bei der DB InfraGO bringe ich neue Infrastruktursysteme in und an das bestehende Schienennetz in Deutschland. Ich halte Projekte zwischen Planung, Auftragnehmern und Baustelle in Bewegung und entwickle dabei täglich meine Fähigkeiten im Projektmanagement weiter.",
     "bullets": [
-      "Steuerung von Auftragnehmern",
-      "Koordination der Projektumsetzung",
-      "Betreuung von Ausschreibungsverfahren für Infrastrukturprojekte an mehreren Standorten"
+      "Steuerung von Auftragnehmern und ihren Arbeiten vor Ort",
+      "Koordination der Umsetzung von Infrastrukturprojekten",
+      "Betreuung von Ausschreibungsverfahren für mehrere Projekte gleichzeitig"
     ]
   }
 }
