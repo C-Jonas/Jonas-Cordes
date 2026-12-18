@@ -84,3 +84,11 @@ downloads:
   - file: poster.pdf
     label: "Project poster"
 ```
+
+### German version
+
+The whole site exists in English (`/`) and German (`/de/`). The DE / EN button in the top bar switches to the same page in the other language.
+
+- Menus, buttons and other site words: `src/lib/i18n.ts`.
+- Home page texts in German: `src/data/site.de.json` (English: `src/data/site.json`).
+- A project's German text: `de.md` next to its `index.md`. The text under the `---` is the German page text. `captions`, `videoTitles` and `downloadLabels` are lists in the same order as `gallery`, `videos` and `downloads` in `index.md`. When you add a picture to `gallery`, add its German caption to `captions` at the same place. Any field left out shows the English text.

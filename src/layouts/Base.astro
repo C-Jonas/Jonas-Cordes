@@ -2,15 +2,21 @@
 import '@fontsource-variable/inter';
 import '../styles/global.css';
 import site from '../data/site.json';
+import siteDe from '../data/site.de.json';
+import { ui, href, type Lang } from '../lib/i18n';
 
-interface Props { title?: string; description?: string; dark?: boolean }
-const { title, description = site.intro } = Astro.props;
+// `path` is this page's address without the language part, e.g. '/projects/velove/'.
+interface Props { title?: string; description?: string; lang?: Lang; path?: string }
+const { title, lang = 'en', path = '/' } = Astro.props;
+const description = Astro.props.description ?? (lang === 'de' ? siteDe.intro : site.intro);
+const t = ui[lang];
+const other: Lang = lang === 'de' ? 'en' : 'de';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · Portfolio`;
+const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · ${t.portfolio}`;
 const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -20,18 +26,23 @@ const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
     <meta property="og:description" content={clean(description)} />
     <meta name="theme-color" content="#ffffff" />
     <meta name="format-detection" content="telephone=no, date=no, email=no, address=no" />
+    <link rel="alternate" hreflang="en" href={new URL(href('en', path), Astro.site)} />
+    <link rel="alternate" hreflang="de" href={new URL(href('de', path), Astro.site)} />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip" href="#main">{t.skip}</a>
     <header class="globalnav">
       <div class="wrap bar">
-        <a class="name" href={`${base}/`}>{site.name}</a>
-        <nav aria-label="Main">
-          <a href={`${base}/#work`}>Work</a>
-          <a href={`${base}/#now`}>Now</a>
-          <a href={`${base}/#about`}>About</a>
-          <a href={`${base}/#contact`}>Contact</a>
+        <a class="name" href={href(lang)}>{site.name}</a>
+        <nav aria-label={t.nav.main}>
+          <a href={href(lang, '/#work')}>{t.nav.work}</a>
+          <a class="hide-s" href={href(lang, '/#now')}>{t.nav.now}</a>
+          <a class="hide-s" href={href(lang, '/#about')}>{t.nav.about}</a>
+          <a href={href(lang, '/#contact')}>{t.nav.contact}</a>
+          <a class="lang" href={href(other, path)} hreflang={other} lang={other} title={t.switchTitle}>
+            <span aria-hidden="true">{other.toUpperCase()}</span><span class="sr">{t.switchLabel}</span>
+          </a>
         </nav>
       </div>
     </header>
@@ -42,7 +53,7 @@ const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
           <span>© {new Date().getFullYear()} {site.name}</span>
           <span class="footlinks">
             {site.links.map((l) => <a href={l.url}>{l.label}</a>)}
-            <a href={`mailto:${site.email}`}>Email</a>
+            <a href={`mailto:${site.email}`}>{t.email}</a>
           </span>
         </div>
       </div>
@@ -76,9 +87,17 @@ const clean = (s: string) => s.replace(/^\[Placeholder\]\s*/, '');
   nav { display: flex; gap: 28px; }
   nav a { color: var(--ink); font-size: 13px; opacity: 0.85; transition: opacity 0.2s; }
   nav a:hover { opacity: 1; text-decoration: none; }
+  nav { align-items: center; }
+  .lang {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 24px; padding: 0 8px;
+    border: 1px solid var(--accent); border-radius: 999px; color: var(--accent) !important; font-weight: 600; font-size: 12px; letter-spacing: 0.04em; opacity: 1 !important;
+  }
+  .lang:hover { background: var(--accent); color: #fff !important; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .foot { background: var(--cloud); color: var(--muted); font-size: 12px; padding: 20px 0 28px; }
   .footbar { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 16px; }
   .footlinks { display: flex; gap: 20px; }
   .footlinks a { color: var(--body); }
-  @media (max-width: 560px) { nav { gap: 16px; } .name { font-size: 14px; } }
+  @media (max-width: 560px) { nav { gap: 14px; } .name { font-size: 14px; } }
+  @media (max-width: 480px) { .hide-s { display: none; } }
 </style>

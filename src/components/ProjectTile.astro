@@ -1,12 +1,13 @@
 ---
 import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
+import { ui, href as link, type Lang } from '../lib/i18n';
 
-interface Props { project: CollectionEntry<'projects'> }
-const { project } = Astro.props;
-const d = project.data;
-const href = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/projects/${project.id}/`;
-const label = { current: 'Current work', personal: 'Personal project', university: 'University project' }[d.category];
+interface Props { id: string; data: CollectionEntry<'projects'>['data']; lang: Lang }
+const { id, data: d, lang } = Astro.props;
+const t = ui[lang];
+const href = link(lang, `/projects/${id}/`);
+const label = t.section[d.category];
 const summary = d.summary.replace(/^\[Placeholder\]\s*/, '');
 ---
 <a class="tile reveal" href={href} data-category={d.category}>
@@ -14,7 +15,7 @@ const summary = d.summary.replace(/^\[Placeholder\]\s*/, '');
     <p class="eyebrow">{label}</p>
     <h3 class="title">{d.title}</h3>
     <p class="summary">{summary}</p>
-    <span class="chev">Learn more</span>
+    <span class="chev">{t.learnMore}</span>
   </div>
   <div class:list={['media', d.coverFit]}>
     <Image src={d.cover} alt={d.coverAlt} widths={[480, 800, 1200]} sizes="(max-width: 833px) 100vw, 590px" />
