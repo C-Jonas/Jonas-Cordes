@@ -45,4 +45,29 @@ const projects = defineCollection({
     }),
 });
 
-export const collections = { projects };
+// German text for a project: src/content/projects/<folder>/de.md, next to index.md.
+// Any field left out falls back to the English one. The text below the --- is the German page text.
+// captions, videoTitles and downloadLabels are lists in the same order as gallery, videos and downloads in index.md.
+const projectsDe = defineCollection({
+  loader: glob({
+    pattern: '*/de.md',
+    base: './src/content/projects',
+    generateId: ({ entry }) => entry.split('/')[0],
+  }),
+  schema: z.object({
+    title: z.string().optional(),
+    client: z.string().optional(),
+    team: z.string().optional(),
+    status: z.string().optional(),
+    summary: z.string().optional(),
+    coverAlt: z.string().optional(),
+    brief: z.string().optional(),
+    tasks: z.string().optional(),
+    result: z.string().optional(),
+    captions: z.array(z.string()).default([]),
+    videoTitles: z.array(z.string()).default([]),
+    downloadLabels: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { projects, projectsDe };
